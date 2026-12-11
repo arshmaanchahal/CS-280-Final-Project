@@ -1,0 +1,650 @@
+index,current_inquiry_status,person_guid,person_entry_term,person_major,county,city,state,zip,country,high_school,high_school_ceeb,unique_id
+0,Inquiry,c9dd16bd-aa9a-49e9-9ef8-1c3a2aac6205,2024 Fall,Computer Science,Prince Georges,Bowie,MD,20715,United States,Bowie High School,210283.0,779341
+25,Inquiry,1fd0043e-d869-4b09-bbc3-f01f954f02ec,2023 Fall,Computer Science,Chester,Landenberg,PA,19350,United States,,,96590
+44,Inquiry,8e6e7cb8-59f5-4b9b-b836-3b54d03e5e67,2026 Fall,Computer Science,Ellis,Midlothian,TX,76065,United States,,,832222
+141,Inquiry,046ea986-8336-4991-b703-157ef9fcc4f1,2025 Fall,Computer Science,Montgomery,Lansdale,PA,19446,United States,NORTH PENN HIGH SCHOOL,392155.0,832303
+161,Inquiry,bde4cdf4-ea9c-4343-9409-7bd9df95fa43,2023 Fall,Computer Science,Branch,Coldwater,MI,49036,United States,,,832318
+176,Inquiry,9790eb55-a1ed-4cca-a49f-4949d18a7f17,2024 Fall,Computer Science,Baltimore City,Baltimore,MD,21201,United States,Carver Vocational-Technical High School,210060.0,832329
+215,Inquiry,7fff3476-36fa-4139-981b-dfbe2a382e4c,2022 Fall,Computer Science,Bucks,Doylestown,PA,18902,United States,Central Bucks High School East,390488.0,832363
+248,Inquiry,0347d2c8-3b2b-47b6-b977-f69890204e3e,2026 Fall,Computer Science,Lehigh,Allentown,PA,18104,United States,Parkland High School,393125.0,832391
+267,Inquiry,3415f9bc-a1c1-4fcc-8a4b-ca20ffdfb7cb,2023 Fall,Computer Science,Northampton,Northampton,PA,18067,United States,Northampton Area High School,393035.0,832407
+281,Inquiry,69006662-6297-4366-832c-e1c8b62abcad,2025 Fall,Computer Science,Hartford,Hartford,CT,06112,United States,CREC Academy of Computer Science and Engineering,,832418
+282,Inquiry,0f3988d4-96cf-461b-a7da-1aebce784adb,2024 Fall,Computer Science,Bucks,Quakertown,PA,18951,United States,Quakertown Community Senior High School,394120.0,790589
+306,Inquiry,a5c271b7-3721-4890-a2c4-44a0b8d66fd1,2024 Fall,Computer Science,Pike,Milford,PA,18337,United States,Delaware Valley High School,392635.0,832435
+324,Inquiry,e8150aea-2c76-42b7-ac1e-60161f5c4cc1,2023 Fall,Computer Science,Kings,Brooklyn,NY,11233,United States,Medgar Evers College Preparatory High School,330759.0,832452
+331,Inquiry,7dd34a1f-e729-44c6-b6b6-94315c1c272c,2025 Fall,Computer Science,Lehigh,Allentown,PA,18103,United States,Building 21 Allentown,390018.0,832458
+341,Inquiry,d957dc4e-97df-46de-85c4-0ffb049878c6,2023 Fall,Computer Science,York,Glen Rock,PA,17327,United States,YORK COUNTY SCHOOL OF TECHNOLOGY,395447.0,832466
+390,Inquiry,8f6fa57c-089f-4ca6-a2eb-f4b41ed378a4,2023 Fall,Computer Science,Philadelphia,Philadelphia,PA,19149,United States,Northeast High School,393407.0,832510
+415,Inquiry,1935c2d5-b85b-4a24-a832-9e247618d5f8,2026 Fall,Computer Science,Berks,Reading,PA,19606,United States,Exeter Township Senior High School,394145.0,832530
+426,Inquiry,c8514ffa-c31a-4475-98cf-c46ca5ccbaf3,2026 Fall,Computer Science,Northampton,Bethlehem,PA,18018,United States,LIBERTY HIGH SCHOOL,390325.0,832540
+448,Inquiry,55638e76-32e6-4bad-a2a9-68dc43f0f588,2025 Fall,Computer Science,Philadelphia,Philadelphia,PA,19119,United States,Commonwealth Connections Academy,396082.0,12077
+558,Inquiry,6c091c41-a3fd-4ed9-a1ea-9048a583d4a7,2026 Spring,Computer Science,Lehigh,Macungie,PA,18062,United States,Emmaus High School,391250.0,832644
+621,Inquiry,e3d7ff84-77a2-4074-af9b-22520d8db131,2026 Fall,Computer Science,Madison,Berea,KY,40403,United States,home school,,832697
+643,Inquiry,dcc9d4d1-d1aa-4de1-8e8a-97025a268906,2025 Fall,Computer Science,Lycoming,Williamsport,PA,17701,United States,Liberty High School,390325.0,832713
+682,Inquiry,a1d48322-d572-458c-a121-4ad13863bc99,2026 Fall,Computer Science,Delaware,Aston,PA,19014,United States,Sun Valley High School,391572.0,832747
+703,Inquiry,a256e024-224d-4984-a6e8-39f530e7b5bc,2022 Fall,Computer Science,Osceola,Kissimmee,FL,34746,United States,,,832766
+725,Inquiry,dd7a4f2c-6fb8-408a-a22a-fbfb55c0a318,2025 Fall,Computer Science,Delaware,Upper Darby,PA,19082,United States,Upper Darby High School,394965.0,832783
+752,Inquiry,b089f77a-971e-42e3-bab1-5db668655ca2,2026 Fall,Computer Science,Lehigh,Allentown,PA,18102,United States,,,832807
+756,Inquiry,99d4b44e-53d8-405b-876c-b073243f5522,2024 Fall,Computer Science,Bucks,Warrington,PA,18976,United States,Central Bucks High School South,394992.0,832810
+760,Inquiry,dacc132b-b518-489f-b0fa-3510e5c8be6a,2023 Fall,Computer Science,Morris,Morristown,NJ,07960,United States,Morristown High School,310840.0,832814
+769,Inquiry,4a32dd5d-ea10-4653-927c-a997ad7fb3bd,2025 Fall,Computer Science,Baltimore City,Gwynn Oak,MD,21207,United States,Forest Park Senior High School,210085.0,832821
+787,Inquiry,b5566f3c-7bf9-4c99-a044-5e573c426a8f,2022 Fall,Computer Science,Union,Westfield,NJ,07090,United States,Westfield High School,311585.0,407070
+800,Inquiry,696f57df-c9cb-49e1-8b9b-7ded58ab6c7e,2022 Fall,Computer Science,Baltimore,Pikesville,MD,21208,United States,,,832846
+813,Inquiry,7ec20eb5-9d54-4e7b-bc17-d66c5068949e,2026 Fall,Computer Science,Columbia,Benton,PA,17814,United States,Benton Area Junior-Senior High School,390270.0,832857
+938,Inquiry,84ae6591-6e14-42e6-b212-ef0525f9062b,2025 Fall,Computer Science,Rockland,Valley Cottage,NY,10989,United States,Nyack High School,334255.0,832955
+969,Inquiry,9afb0c38-3082-4126-9f93-27bb6cee24e0,2022 Fall,Computer Science,Duval,Jacksonville,FL,32224,United States,,,832981
+1022,Inquiry,99a11707-0ba1-42e4-bd51-23b8c9f1b07e,2024 Fall,Computer Science,Essex,N Caldwell,NJ,07006,United States,West Essex Senior High School,311579.0,833022
+1041,Inquiry,4397ecca-35e2-4ef4-9f38-3be14bfe22f0,2022 Fall,Computer Science,Philadelphia,Philadelphia,PA,19116,United States,George Washington High School,393323.0,833039
+1132,Inquiry,2285c18d-0739-4df7-af43-8c93ade85d93,2026 Fall,Computer Science,Kings,Brooklyn,NY,11206,United States,,,833116
+1207,Inquiry,2d020853-fdf2-413a-88a5-569fa95a70f2,2023 Fall,Computer Science,Bucks,Newtown,PA,18940,United States,The Wilberforce School,311264.0,833183
+1220,Inquiry,9001fc14-bf22-42bb-8e07-84f9aed42598,2024 Fall,Computer Science,Frederick,Middletown,MD,21769,United States,Middletown High School,210755.0,833194
+1249,Inquiry,3e114197-1166-42c2-9e64-bc071969f85d,2024 Fall,Computer Science,Lawrence,New Wilmngtn,PA,16142,United States,,,833217
+1266,Inquiry,25a9117c-0573-4269-91ad-14f9dd246c99,2022 Fall,Mathematics,York,York,PA,17404,United States,Central York High School,395430.0,296505
+1285,Inquiry,608cb2b2-ae77-4920-ba15-b77e0b01b939,2025 Fall,Mathematics,Morris,Succasunna,NJ,07876,United States,Roxbury High School,311415.0,25373
+1319,Inquiry,9565b1a2-2c7e-4a80-8e3c-b7861ad598f0,2022 Fall,Mathematics,Northampton,Nazareth,PA,18064,United States,Nazareth Area High School,392860.0,833268
+1356,Inquiry,00bc54cd-a38d-4177-9a49-dc239171e695,2024 Fall,Mathematics,Lehigh,Macungie,PA,18062,United States,,,833298
+1407,Inquiry,0162c011-050f-44f3-badc-f960f3c1ecc2,2022 Fall,Mathematics,Columbia,Magnolia,AR,71753,United States,,,833340
+1411,Inquiry,5f7a1391-2510-4dcc-ab72-4e17eaec462b,2026 Fall,Mathematics,Will,Wilmington,IL,60481,United States,,,833344
+1461,Inquiry,04b165bc-6af8-4dc9-a3a5-c53fef93a2c4,2023 Fall,Mathematics,Lincoln,Cherryville,NC,28021,United States,,,833385
+1469,Inquiry,02c99402-3df9-41cc-8b2e-7c3abfbcc440,2025 Fall,Computer Science,Philadelphia,Philadelphia,PA,19141,United States,Boy's Latin of Philadelphia Charter School,393378.0,833392
+1492,Inquiry,c0e008c8-8990-428e-8695-3d8c44970903,2025 Fall,Computer Science,Queens,Cambria Hts,NY,11411,United States,Holy Cross High School,331927.0,833412
+1550,Inquiry,5db485e9-be41-4b6f-9d64-81ef5c65c824,2026 Fall,Computer Science,Chester,Chester Sprgs,PA,19425,United States,Owen J Roberts High School,394085.0,833463
+1559,Inquiry,6f294bc6-a30c-4c9f-bb9b-91c22ffcda57,2024 Fall,Computer Science,Berks,Temple,PA,19560,United States,,,833471
+1651,Inquiry,277bfcbf-f433-4a54-b62b-e596221946e2,2026 Fall,Computer Science,Walla Walla,Walla Walla,WA,99362,United States,Home School Clearinghouse (Internal),970000.0,833548
+1705,Inquiry,f01621b8-6d36-4987-8ccc-2862adfe8136,2025 Fall,Computer Science,Lehigh,Allentown,PA,18103,United States,Louis E Dieruff High School,390038.0,833597
+1722,Inquiry,51a61291-d840-47fb-9209-cd5edb86ab93,2023 Fall,Computer Science,Northampton,Northampton,PA,18067,United States,Northampton Area High School,393035.0,833613
+1730,Inquiry,49daa265-7511-4d8c-9166-662013bffb21,2025 Fall,Computer Science,Lehigh,Coplay,PA,18037,United States,Parkland High School,393125.0,833621
+1777,Inquiry,b7c52479-6a5a-43c6-a56d-7f3336820649,2022 Fall,Computer Science,Northampton,Bethlehem,PA,18017,United States,Lehigh Valley Academy Regional Charter School,390329.0,833659
+1835,Inquiry,975a2df1-895b-478d-b35c-87d4b14343da,2026 Fall,Computer Science,Berks,Reading,PA,19606,United States,Antietam High School,394155.0,13880
+1897,Inquiry,0ae5c40d-f29f-4b6a-bb87-9936ed812297,2023 Fall,Computer Science,Hudson,Hoboken,NJ,07030,United States,Hoboken High School,310555.0,833757
+1898,Inquiry,38c3759f-a0a2-4310-904f-b0734a47399c,2023 Fall,Computer Science,Maricopa,Buckeye,AZ,85396,United States,,,833758
+1913,Inquiry,c0361a5b-a9fb-419a-8dd5-9e1af64e492b,2024 Fall,Computer Science,Philadelphia,Philadelphia,PA,19116,United States,,,833769
+1941,Inquiry,d5ec204c-7a78-4d14-b59d-477f10596e52,2023 Fall,Computer Science,Montgomery,Lansdale,PA,19446,United States,Gwynedd-Mercy Academy,391600.0,833792
+1959,Inquiry,058b31ad-2d0e-455a-9fa5-15b13ad1dfe5,2026 Fall,Computer Science,Monroe,Stroudsburg,PA,18360,United States,Notre Dame High School,391148.0,833806
+1983,Inquiry,2cf71a67-7609-4408-8854-41e468d0f825,2024 Fall,Computer Science,Lehigh,Allentown,PA,18102,United States,Executive Education Academy,390022.0,833826
+2001,Inquiry,96ce1aaa-adbb-461d-8b94-b506b75affbf,2023 Fall,Computer Science,Baltimore,Nottingham,MD,21236,United States,"Parkville High School and Center for Mathematics, Science, and Computer Science",210155.0,540077
+2065,Inquiry,9b33da2b-80e5-48e9-9ff4-1470684bb9c7,2024 Fall,Computer Science,Lehigh,Germansville,PA,18053,United States,Northwestern Lehigh High School,393002.0,833896
+2085,Inquiry,bdc879e2-d3cd-4250-a27c-75727e55fdac,2022 Fall,Mathematics,Franklin,Youngsville,NC,27596,United States,,,833914
+2099,Inquiry,73c3157c-c508-48b4-91f0-427a1d295943,2024 Fall,Computer Science,Northampton,Bethlehem,PA,18017,United States,Liberty High School,390325.0,833926
+2174,Inquiry,dcd77cbc-ae42-420d-a570-85d0f2379034,2024 Fall,Computer Science,Montgomery,Pennsburg,PA,18073,United States,Upper Perkiomen High School,391115.0,821376
+2196,Inquiry,7ca8b0a0-c973-4839-b935-ae152c878584,2024 Fall,Computer Science,Frederick,Emmitsburg,MD,21727,United States,CATOCTIN HIGH SCHOOL,211015.0,834006
+2207,Inquiry,ae547321-3a6f-4d23-a5f2-a8e3ec87733f,2022 Fall,Computer Science,Monmouth,Englishtown,NJ,07726,United States,Howell High School,310375.0,534952
+2220,Inquiry,d07a6331-bd32-4e7d-8539-c965390df97f,2024 Fall,Mathematics,Philadelphia,Philadelphia,PA,19115,United States,Mast Community Charter School,393386.0,165989
+2225,Inquiry,03b25c3d-f571-4a54-892a-9d25d628b97f,2026 Fall,Mathematics,Lebanon,Palmyra,PA,17078,United States,Palmyra Area High School,393145.0,101862
+2230,Inquiry,910120d5-faff-4ee0-bca0-9a1eb17a613f,2026 Fall,Computer Science,Montgomery,Collegeville,PA,19426,United States,,,834027
+2236,Inquiry,0aaa282b-982a-4c2b-954f-27df78379c63,2022 Fall,Computer Science,Sussex,Stanhope,NJ,07874,United States,Pope John XXIII Regional High School,311407.0,403856
+2284,Inquiry,188fd52a-2442-4bcf-8f57-8924e9a26b6d,2023 Fall,Computer Science,Montgomery,Huntingdon Vy,PA,19006,United States,Woodlynde School,394289.0,834074
+2308,Inquiry,4ac5a473-b0a9-4c1e-9556-1c2f7d6f20af,2022 Fall,Mathematics,Comanche,Lawton,OK,73505,United States,,,834093
+2315,Inquiry,dd8765d3-4888-4df6-bdc6-e01f5975dd76,2025 Fall,Mathematics,Bucks,Bensalem,PA,19020,United States,Villa Joseph Marie High School,392990.0,834098
+2333,Inquiry,764be0d7-2507-4c8f-b0f7-fe573e2b146c,2022 Fall,Computer Science,Lehigh,Allentown,PA,18102,United States,William Allen High School,390020.0,591862
+2352,Inquiry,3bc7445d-3402-40c9-8a59-bcff6fcbc598,2022 Fall,Computer Science,Bucks,Penndel,PA,19047,United States,NESHAMINY HIGH SCHOOL,392145.0,834128
+2380,Inquiry,0f7d7779-b7fc-45d0-9a9a-18a4b318c563,2025 Fall,Computer Science,Warren,Hackettstown,NJ,07840,United States,Warren Hills Regional High School,311570.0,834146
+2384,Inquiry,740060d9-e550-4244-b87f-6e42a4c563d6,2025 Fall,Computer Science,Carbon,Jim Thorpe,PA,18229,United States,Jim Thorpe Senior High School,391945.0,624521
+2409,Inquiry,9432fb43-45fe-48a9-9a00-86090341feeb,2023 Fall,Computer Science,Lehigh,Allentown,PA,18102,United States,William Allen High School,390020.0,834169
+2416,Inquiry,c079540f-eeaf-429b-9cc0-c9ec24eab572,2022 Fall,Computer Science,Hidalgo,Mission,TX,78572,United States,,,834174
+2444,Inquiry,312825ad-1e4b-4cc1-b8a0-79081f5ad48c,2024 Fall,Mathematics,Montgomery,Oreland,PA,19075,United States,Springfield Township High School,393515.0,834197
+2458,Inquiry,f633d9d8-189f-4ded-83ec-87d3570b5108,2026 Fall,Computer Science,Philadelphia,Philadelphia,PA,19120,United States,Aspira Bilingual Cyber Charter School,392802.0,834207
+2476,Inquiry,c77d1791-5b4c-4eb8-8f48-0bd8c6c17bb3,2024 Fall,Computer Science,Somerset,Marion Sta,MD,21838,United States,,,834221
+2665,Inquiry,e6be0b63-3911-47aa-922d-46692e03de73,2024 Fall,Computer Science,Lancaster,Lancaster,PA,17601,United States,Hempfield High School,392140.0,834382
+2682,Inquiry,f61e0527-4786-440d-b7b1-b9b001065d1e,2022 Fall,Computer Science,King,Auburn,WA,98001,United States,,,834395
+2700,Inquiry,a4ce57a5-ea16-422f-868e-1df1979d6920,2025 Spring,Computer Science,Northampton,Easton,PA,18045,United States,,,834410
+2716,Inquiry,7ca6930b-4e36-4c01-a51b-b733a1292eaa,2025 Spring,Computer Science,Montgomery,Silver Spring,MD,20904,United States,"PAINT BRANCH HIGH SCHOOL, BURTONSVILLE, MD, 20866",210316.0,834422
+2733,Inquiry,bc9ee476-8593-4069-bc4f-76672b2bca04,2022 Fall,Computer Science,Honolulu,Wahiawa,HI,96786,United States,,,834436
+2796,Inquiry,d9087fd5-257d-4645-947e-74697fd7e7c3,2025 Fall,Computer Science,Delaware,Sharon Hill,PA,19079,United States,Academy Park High School,394515.0,795293
+2809,Inquiry,ac6ccedb-9b59-46c4-b1a0-24cbdc04b6cb,2025 Fall,Mathematics,Richmond,Staten Island,NY,10314,United States,Saint Peter's Boys High School,335395.0,834495
+2912,Inquiry,792134d6-d2b5-4974-bb3a-5f6cf7c578c9,2022 Fall,Computer Science,Fairfield,Stratford,CT,06614,United States,,,834585
+2987,Inquiry,52f9d6c3-4347-4b7b-a064-384e810199cc,2022 Fall,Mathematics,York,Wrightsville,PA,17368,United States,Eastern York High School,395390.0,834647
+3067,Inquiry,f74f44c0-9497-49d5-9f4f-c1d26dc6b2c5,2024 Fall,Computer Science,Carbon,Palmerton,PA,18071,United States,Palmerton Area High School,393140.0,834714
+3080,Inquiry,b72f39e5-b614-4cd9-b941-92cb0a664d5a,2026 Fall,Computer Science,Warren,Hackettstown,NJ,07840,United States,Hackettstown High School,310465.0,834724
+3109,Inquiry,97462cd3-64a4-47fe-ba79-22217465431f,2024 Fall,Computer Science,Nassau,W Hempstead,NY,11552,United States,Malverne High School,332990.0,834746
+3128,Inquiry,6030a3e4-e94e-44ee-aeb6-9efd5dd1f351,2024 Spring,Computer Science,Atlantic,Dorothy,NJ,08317,United States,Buena Regional High School,310154.0,834760
+3226,Inquiry,ef78bf1e-90dc-4a66-a02f-d53c356c2ae5,2022 Fall,Computer Science,Lehigh,Whitehall,PA,18052,United States,Building 21 Allentown High School,390018.0,834849
+3236,Inquiry,b0929c88-1898-4f15-b718-568425165d27,2024 Fall,Computer Science,San Diego,Carlsbad,CA,92011,United States,Sage Creek High School,54709.0,834858
+3321,Inquiry,069f947b-260a-4fc4-bcd8-81227cc8e54f,2026 Fall,Computer Science,Lehigh,Allentown,PA,18109,United States,Louis E Dieruff High School,390038.0,834930
+3331,Inquiry,d3a2738c-efa2-405b-b992-d0876c515def,2025 Fall,Computer Science,Berks,Hamburg,PA,19526,United States,FLEETWOOD AREA HIGH SCHOOL,391390.0,631314
+3347,Inquiry,1f5ae7a0-5dee-4c0c-8dd3-b3df6cf5806e,2026 Fall,Computer Science,Ocean,Brick,NJ,08723,United States,Christian Brothers Academy,310693.0,834950
+3381,Inquiry,485f4235-1c97-4edb-a634-e3d3cdbf3834,2025 Fall,Computer Science,Hartford,Bristol,CT,06010,United States,Bristol Central High School,70075.0,834978
+3389,Inquiry,0b664173-4898-46f5-a49e-56d248302c54,2022 Fall,Mathematics,Cumberland,Mechanicsburg,PA,17050,United States,Trinity High School,394567.0,834986
+3406,Inquiry,6e84a246-a1e3-4108-a8e5-0b6783185a49,2024 Fall,Computer Science,Warren,Phillipsburg,NJ,08865,United States,,,835002
+3414,Inquiry,346dba5b-8dc9-486b-9ec4-ceac58caa8d6,2025 Spring,Computer Science,Cook,Chicago,IL,60644,United States,North Lawndale College Preparatory Charter High School,141057.0,835009
+3429,Inquiry,8177004b-7ff4-4a7a-8510-521dbc40b379,2026 Fall,Computer Science,Berks,Hamburg,PA,19526,United States,Hamburg Area High School,391620.0,835022
+3447,Inquiry,62f02873-cb74-46df-968e-c90dbcce074e,2026 Fall,Computer Science,Union,Linden,NJ,07036,United States,Union County Vocational Technical School,311351.0,835038
+3466,Inquiry,86157b68-e85d-4d4a-840d-27aa2a559a37,2023 Fall,Computer Science,Berks,Mertztown,PA,19539,United States,Brandywine Heights Area High School,394830.0,835055
+3511,Inquiry,0048bbf0-7871-4e3b-b091-c830c19ba483,2026 Fall,Computer Science,Essex,Newark,NJ,07104,United States,Barringer High School,310880.0,835094
+3530,Inquiry,3a65ca83-dcd1-4752-98e1-107543eab0ee,2022 Fall,Computer Science,Monroe,E Stroudsburg,PA,18302,United States,East Stroudsburg High School- South,391150.0,835109
+3565,Inquiry,c496fce4-dcb3-4715-aa6b-73d3114cf62a,2026 Fall,Computer Science,Orange,Highland Mills,NY,10930,United States,Monroe Woodbury High School,331297.0,835142
+3586,Inquiry,ec3159d2-0626-40b9-b883-6cbfec6884a5,2025 Fall,Computer Science,Berks,Douglassville,PA,19518,United States,Daniel Boone Area High School,390160.0,835159
+3596,Inquiry,16ab94b8-edb1-4ad4-bbec-329ba2e9190d,2026 Fall,Computer Science,Northampton,Bethlehem,PA,18017,United States,Liberty High School,390325.0,835168
+3644,Inquiry,441de6e7-c0fc-4517-8196-0ae1f704e4fb,2025 Fall,Mathematics,Wayne,Lake Ariel,PA,18436,United States,Western Wayne High School,392085.0,835205
+3713,Inquiry,b4d46518-3db4-49bc-a6f9-b9d38c8bd80e,2023 Fall,Computer Science,San Diego,San Diego,CA,92117,United States,,,835265
+3728,Inquiry,e76ac996-f45f-40c7-8b98-a400e7659b90,2024 Fall,Computer Science,Bucks,Southampton,PA,18966,United States,Archbishop Wood High School,395032.0,492687
+3737,Inquiry,b0cbe2c0-5cbf-420e-ba15-ef15fae5a25e,2023 Fall,Computer Science,Monmouth,Aberdeen,NJ,07747,United States,Matawan Regional High School,310755.0,835284
+3741,Inquiry,ee036373-3131-4009-b2b7-fd4892837fc6,2025 Fall,Mathematics,Tangipahoa,Kentwood,LA,70444,United States,Kentwood High School,191385.0,835287
+3762,Inquiry,94036bf8-16ad-4e55-9694-25489380497e,2024 Fall,Computer Science,Montgomery,Telford,PA,18969,United States,Souderton Area High School,394635.0,835304
+3790,Inquiry,5b90818a-d3c8-4409-8bb3-fce49c27715b,2023 Fall,Computer Science,Prince Georges,Temple Hills,MD,20748,United States,Potomac High School,210803.0,835325
+3848,Inquiry,db14c74a-5d32-46be-b0e5-ce5f28bbe0ae,2022 Fall,Computer Science,Kings,Brooklyn,NY,11223,United States,,,835372
+3853,Inquiry,3937869f-95d3-4429-b316-2c49714efcac,2026 Fall,Computer Science,Montgomery,E Greenville,PA,18041,United States,Upper Perkiomen High School,391115.0,13302
+3888,Inquiry,e0e87fcd-5d94-47b3-b03f-835d526b704d,2026 Fall,Computer Science,Lehigh,Bethlehem,PA,18018,United States,Liberty High School,390325.0,835407
+3901,Inquiry,0b9c7974-33ae-43bb-ab5e-39c0b865f8f7,2023 Fall,Computer Science,Lehigh,Center Valley,PA,18034,United States,Southern Lehigh High School,390830.0,835418
+3964,Inquiry,8dbde97a-7cae-4eb7-9e03-492999d50ee0,2022 Fall,Computer Science,Berkeley,Martinsburg,WV,25405,United States,,,835477
+3990,Inquiry,0432a446-c0a1-4aa8-8b10-e673dd3099cb,2025 Fall,Computer Science,Northampton,Easton,PA,18045,United States,Easton Area High School,391130.0,835500
+4019,Inquiry,666377ff-a81e-48e7-9b6e-684efd924abf,2026 Fall,Computer Science,Nassau,Glen Cove,NY,11542,United States,Holy Trinity Diocesan High School,332363.0,835528
+4021,Inquiry,fc457ce3-1e36-44fc-94bc-cd3c94bf4935,2022 Fall,Computer Science,Arlington,Arlington,VA,22204,United States,,,835530
+4053,Inquiry,e112881d-d054-4d25-96f8-0dee51f7040e,2025 Fall,Computer Science,Middlesex,Plainsboro,NJ,08536,United States,West Windsor-Plainsboro High School North,311232.0,835559
+4055,Inquiry,190a2ddb-a7c7-41ec-a1b8-61799e657cf9,2024 Fall,Computer Science,Passaic,Paterson,NJ,07503,United States,,,835561
+4059,Inquiry,fe6ec351-8999-4163-95fe-97648f73b498,2026 Fall,Mathematics,Nassau,Glen Cove,NY,11542,United States,Glen Cove High School,332095.0,835565
+4082,Inquiry,010b2d69-923f-46ff-9d15-3385a0b6e03f,2022 Fall,Computer Science,Riverside,Temecula,CA,92592,United States,,,835584
+4133,Inquiry,b2285b54-0085-40bd-a647-c2ce78a72fe4,2026 Fall,Computer Science,Philadelphia,Philadelphia,PA,19149,United States,Roman Catholic High School,393440.0,835623
+4216,Inquiry,2ce7ac1e-2766-44fb-abe2-86f16d446eed,2024 Fall,Computer Science,Suffolk,West Babylon,NY,11704,United States,West Babylon Senior High School,330287.0,835690
+4223,Inquiry,8c582e1a-d59c-4cd0-869e-50868d74abde,2023 Fall,Mathematics,Northampton,Bethlehem,PA,18020,United States,Nazareth area high school,392860.0,761094
+4228,Inquiry,f59f938e-b49c-455c-8dd4-dd14908bf0a5,2024 Fall,Mathematics,Atlantic,Egg Harbor Cy,NJ,08215,United States,Pilgrim Academy,310302.0,835701
+4233,Inquiry,22befe38-3870-456b-a361-748ef1038631,2024 Fall,Computer Science,Monmouth,Neptune,NJ,07753,United States,,,60009
+4241,Inquiry,98087a10-9d05-4bf5-9334-28ee5c1975d7,2024 Fall,Mathematics,Burlington,Marlton,NJ,08053,United States,,,252283
+4258,Inquiry,9af595b8-fcb8-4758-8d42-6a18fd2e459d,2025 Fall,Mathematics,Montgomery,Erdenheim,PA,19038,United States,Springfield Township Hs,393515.0,835727
+4270,Inquiry,74c7ce1a-f40e-4f7d-8678-10fbe6c8957f,2024 Fall,Computer Science,Val Verde,Del Rio,TX,78840,United States,,,835738
+4275,Inquiry,2d1b165f-0e8d-42d4-a97c-a580e1ab019a,2026 Fall,Mathematics,Bradford,Towanda,PA,18848,United States,Towanda Junior Senior High School,394845.0,576929
+4291,Inquiry,65e8c561-e1fc-47f1-bcb6-1d8c7bd804a2,2024 Fall,Computer Science,Kings,Brooklyn,NY,11205,United States,,,835754
+4294,Inquiry,f4e97a80-fe01-4ce8-bda8-498c4b53aacd,2025 Fall,Computer Science,Essex,East Orange,NJ,07017,United States,West Side High School,310975.0,835756
+4304,Inquiry,ea8bc837-62a7-447b-9bbc-5b4f4068bb86,2022 Fall,Computer Science,Brazoria,Pearland,TX,77584,United States,,,835764
+4305,Inquiry,65f83048-6a08-401c-a3d0-b268d79d35ea,2026 Fall,Computer Science,Fairfield,Trumbull,CT,06611,United States,Information Technology & Software Engineering High School,3.0,835765
+4385,Inquiry,09265cfd-7b47-4d10-a639-ac4642516f3b,2024 Fall,Computer Science,Cook,Chicago,IL,60617,United States,,,835830
+4410,Inquiry,4b2d127f-0f5e-4174-9a0c-d5c1088b2a78,2024 Fall,Computer Science,Bucks,Doylestown,PA,18901,United States,Central Bucks High School South,394992.0,695687
+4413,Inquiry,9e371f08-22ac-4d66-8c40-bfb75c22c9ee,2024 Fall,Computer Science,Richmond,Staten Island,NY,10312,United States,,,830139
+4419,Inquiry,d791b179-75f1-412a-aac1-344aa393c64c,2023 Fall,Computer Science,Cumberland,Enola,PA,17025,United States,East Pennsboro Area High School,391260.0,835856
+4420,Inquiry,78acc118-d11a-4ec6-b31f-579b1b621005,2025 Fall,Computer Science,Wayne,Jefferson Twp,PA,18436,United States,North Pocono High School,392765.0,816406
+4438,Inquiry,cd0ad4e7-4cd9-4b0d-9c41-ff90cb5d04b0,2026 Fall,Computer Science,Richmond,Staten Island,NY,10310,United States,Ralph R McKee Career and Technical Education High School,335375.0,835873
+4447,Inquiry,0b24dc3e-af22-4496-abc3-c6a3637db3cd,2023 Fall,Computer Science,Polk,Des Moines,IA,50316,United States,,,835881
+4490,Inquiry,951417f3-7c78-4a6d-b056-c879ba33dc13,2026 Fall,Mathematics,Nassau,Bethpage,NY,11714,United States,,,835916
+4499,Inquiry,258bd19f-ef05-452d-bb41-b73a1cad03cc,2026 Fall,Mathematics,Philadelphia,Philadelphia,PA,19111,United States,Reach Cyber Charter School,390016.0,835924
+4521,Inquiry,dee4afda-8d28-4a75-a1ee-e883a4ee0de4,2024 Fall,Mathematics,Richmond,Staten Island,NY,10307,United States,Monsignor Farrell High School,335352.0,681240
+4531,Inquiry,7d95b80d-2b57-4ddc-b0fe-b134caab8f55,2022 Fall,Computer Science,Cumberland,Camp Hill,PA,17011,United States,Camp Hill High School,390525.0,835953
+4550,Inquiry,7b2a2d40-ee8c-4567-b46d-a33e8d57ee29,2026 Fall,Computer Science,York,York,PA,17404,United States,Central York High School,395430.0,835970
+4559,Inquiry,7d554743-7609-4ff7-8c89-e462d737c049,2025 Fall,Computer Science,Somerset,Bridgewater,NJ,08807,United States,Bridgewater-Raritan Regional High School,310753.0,835978
+4591,Inquiry,c6504dc6-3d14-434b-8732-c668bb6b2c55,2026 Fall,Mathematics,Anne Arundel,Pasadena,MD,21122,United States,,,836008
+4592,Inquiry,281c42c8-cc0f-4b76-a30a-250dd3d81b77,2024 Spring,Computer Science,Warren,Washington,NJ,07882,United States,,,836009
+4649,Inquiry,d7a690d0-4ad5-42fb-a5c9-14e0288020e8,2026 Fall,Computer Science,New York,New York,NY,10029,United States,Urban Assembly Gateway School For Technology,333814.0,836050
+4688,Inquiry,68047a50-248c-4c2f-ac63-26f7e8fbec12,2023 Fall,Computer Science,Bucks,Bristol,PA,19007,United States,Conwell-Egan Catholic High School,391361.0,407592
+4695,Inquiry,88fb309a-cd3f-497e-bbd9-3aa9f9576809,2025 Fall,Computer Science,Montgomery,Glenside,PA,19038,United States,Springfield Township High School,393515.0,836087
+4711,Inquiry,2f654e21-0614-4df0-bbea-ed36a0dea25a,2025 Fall,Computer Science,Northampton,Easton,PA,18045,United States,Freedom High School,390322.0,836099
+4787,Inquiry,821bf60f-f737-43a5-b5f6-7c1781d49289,2023 Fall,Computer Science,Montgomery,Gaithersburg,MD,20878,United States,,,286446
+4821,Inquiry,34d84238-d331-43d7-8e29-a86db274fc12,2023 Fall,Computer Science,Hartford,Glastonbury,CT,06033,United States,Glastonbury High School,70215.0,836193
+4858,Inquiry,4d6411c4-7d33-4d24-8085-d8ccec09b994,2023 Fall,Computer Science,Lehigh,Allentown,PA,18102,United States,BUILDING 21 ALLENTOWN,390018.0,836224
+4889,Inquiry,eed8b312-8fe6-4197-b1fc-f0b3aa6bf8ed,2025 Fall,Computer Science,Nassau,Plainview,NY,11803,United States,Bethpage High School,330420.0,836247
+4902,Inquiry,2b33961d-c487-407e-8e23-39a8ceb93b8f,2024 Fall,Mathematics,Kent,Worton,MD,21678,United States,,,836258
+4908,Inquiry,bb04639a-a82b-470d-8b92-b5636ddcd885,2024 Fall,Mathematics,Middlesex,East Hampton,CT,06424,United States,Portland High School,70620.0,836264
+4947,Inquiry,61163a0f-94b6-4540-8beb-8959b2701e81,2025 Fall,Computer Science,Union,Scotch Plains,NJ,07076,United States,Scotch Plains-Fanwood High School,311360.0,836300
+4969,Inquiry,2c3679f4-4649-46aa-83a1-443d7bacbfa9,2023 Fall,Computer Science,New Castle,Wilmington,DE,19801,United States,,,836320
+5004,Inquiry,2b4d8bbc-3676-4446-809c-ee0eed6a5a35,2023 Fall,Computer Science,Charles,Waldorf,MD,20601,United States,,,836350
+5112,Inquiry,eea5a2ba-7363-4e79-8831-8296e97060ca,2024 Fall,Computer Science,Clayton,Riverdale,GA,30274,United States,,,836445
+5120,Inquiry,26326eba-64e7-4789-a4c1-9c5a9d48aa41,2026 Fall,Computer Science,Hunterdon,High Bridge,NJ,08829,United States,Voorhees High School,310433.0,662395
+5125,Inquiry,ce8e948a-49da-4fde-b1fa-23989f4bfd89,2024 Fall,Computer Science,Lehigh,Catasauqua,PA,18032,United States,Catasauqua High School,390590.0,836454
+5146,Inquiry,eefb9f8a-a118-4a80-9771-1a1fdaca652b,2024 Fall,Computer Science,Lea,Lovington,NM,88260,United States,,,836471
+5157,Inquiry,adc0eb78-645a-40d1-8d25-418e357ce74b,2024 Fall,Computer Science,Baltimore,Pikesville,MD,21208,United States,Towson High School,211035.0,836480
+5174,Inquiry,05f413d2-6817-4c9c-83b7-2d018ae97708,2026 Fall,Computer Science,Queens,Jamaica,NY,11434,United States,Thomas Edison Career and Technical High School,332585.0,836496
+5186,Inquiry,abab60b8-bd85-47cf-a887-96bf18e62935,2024 Fall,Computer Science,Montgomery,Lansdale,PA,19446,United States,North Penn High School,392155.0,836506
+5276,Inquiry,d433ff73-ce79-4ab0-8e4f-dbae879d22dc,2023 Fall,Computer Science,Dekalb,Decatur,GA,30032,United States,,,836581
+5302,Inquiry,dc5b35b0-ebc3-4a14-af82-268db32e7c5c,2024 Fall,Computer Science,Kings,Brooklyn,NY,11215,United States,Midwood High School at Brooklyn College,330775.0,836600
+5312,Inquiry,511d0f59-9166-4e8e-ac75-8ea3df31a454,2023 Fall,Computer Science,Montgomery,Rockville,MD,20853,United States,Rockville High School,210914.0,836606
+5336,Inquiry,603a0000-28fd-4e6b-9f2f-680324a4d5c0,2024 Fall,Computer Science,Prince Georges,Bowie,MD,20715,United States,,,836626
+5348,Inquiry,c6dc0796-14f4-4991-bf31-fb7b35f6df84,2023 Fall,Computer Science,Lehigh,Emmaus,PA,18049,United States,Lehigh Valley Academy Regional Charter School,390329.0,836636
+5394,Inquiry,e7ce24c0-ff13-4f4f-8054-a2a717563b48,2026 Fall,Computer Science,New London,Waterford,CT,06385,United States,Waterford High School,70873.0,836672
+5405,Inquiry,c6e75927-d2d2-40e7-a5d8-b9a1e9588d6a,2025 Fall,Computer Science,New Castle,Bear,DE,19701,United States,"MOT Charter School, High School Campus",80102.0,836681
+5417,Inquiry,f3747691-2212-4fba-8c9b-e2213bce4ebd,2025 Fall,Computer Science,New Castle,Newark,DE,19702,United States,,,836689
+5446,Inquiry,433f70f3-86f4-46c3-8960-0803153a9663,2023 Fall,Computer Science,Harris,Houston,TX,77086,United States,,,836714
+5599,Inquiry,9ba65322-31b3-40b7-a886-d29c4caaf275,2024 Fall,Computer Science,Union,Union,NJ,07083,United States,Union County Academy For Information Technology,311381.0,836846
+5610,Inquiry,1cc611b7-3d2d-4836-929b-d2724238c9ef,2026 Spring,Computer Science,Baltimore,Middle River,MD,21220,United States,Chesapeake High School,210071.0,836856
+5650,Inquiry,d5ea4742-abb3-4ac4-afe4-aff697743317,2022 Fall,Computer Science,Luzerne,West Pittston,PA,18643,United States,Wyoming Area High School,394005.0,836891
+5689,Inquiry,8f8c0e09-a0d6-43df-a1d7-c3f376acb4cf,2025 Fall,Computer Science,Queens,Jamaica,NY,11436,United States,New Visions Charter High School Advanced Math & Science IV,332551.0,836922
+5765,Inquiry,5e069d75-cd75-42fa-bdb3-08c06ca9c8f3,2022 Fall,Computer Science,Snohomish,Lynnwood,WA,98036,United States,,,836982
+5792,Inquiry,93b55392-ad3d-437a-8b4b-04ef35b72183,2022 Fall,Computer Science,Lehigh,Coopersburg,PA,18036,United States,,,837005
+5821,Inquiry,a26aa223-b9fd-47ed-bf45-78c70233dce1,2023 Fall,Mathematics,San Diego,Bonita,CA,91902,United States,,,837024
+5834,Inquiry,ff1f28b0-8e5d-4d11-9914-aaeb361736d5,2024 Fall,Computer Science,Travis,Austin,TX,78753,United States,,,837037
+5853,Inquiry,bf08484d-9ddb-42e2-99a3-40718531af1f,2026 Fall,Computer Science,Montgomery,Pennsburg,PA,18073,United States,Upper Perkiomen High School,391115.0,837053
+5856,Inquiry,6d64e67b-d3a6-4ff0-b3af-a1f8e48c8c66,2023 Fall,Computer Science,Lehigh,Bethlehem,PA,18018,United States,Liberty High School,390325.0,837056
+5898,Inquiry,bb9ce6ba-2a9e-4f74-a44d-ca2d9175e471,2026 Fall,Computer Science,Chester,Downingtown,PA,19335,United States,"CFS, The School at Church Farm",393150.0,837088
+5982,Inquiry,3d972099-c17b-43ff-b366-2f898f819349,2023 Fall,Computer Science,Northampton,Hellertown,PA,18055,United States,SAUCON VALLEY SENIOR HIGH SCHOOL,391745.0,837155
+6018,Inquiry,eb059e8e-9c40-4b1a-bcca-14e479fdcfc8,2025 Fall,Computer Science,New Castle,Middletown,DE,19709,United States,Middletown High School,80092.0,837186
+6019,Inquiry,10ecc3b0-1d2b-448b-beed-56786f52c44f,2023 Fall,Mathematics,Monroe,Brodheadsvlle,PA,18322,United States,Allentown Central Catholic High School,390025.0,837187
+6062,Inquiry,e6f8d67d-fec7-4709-8a57-3b2a2db67e98,2023 Fall,Computer Science,Medina,Rio Medina,TX,78066,United States,,,837218
+6195,Inquiry,cf8545a1-f5e9-4499-984b-3477d521e394,2023 Fall,Computer Science,Maricopa,Goodyear,AZ,85338,United States,,,837330
+6199,Inquiry,5b3b85c1-b440-4a0b-8976-02aa251b5293,2024 Fall,Computer Science,Gwinnett,Stone Mtn,GA,30087,United States,,,837334
+6348,Inquiry,4d7c0f27-9678-48cb-a42c-d63aac25786a,2025 Fall,Computer Science,Prince William,Haymarket,VA,20169,United States,Battlefield High School,471069.0,837449
+6358,Inquiry,a8723357-b66b-4d4a-b594-5f87d74ec134,2024 Fall,Mathematics,New Castle,Bear,DE,19701,United States,Padua Academy,80183.0,837457
+6376,Inquiry,af5f29fa-3724-460e-b1d9-41bc2a0aacab,2025 Fall,Computer Science,Lehigh,Slatington,PA,18080,United States,Northern Lehigh High School,394600.0,837473
+6479,Inquiry,7fdc08ca-658a-4d1d-8575-577cbcaf3103,2026 Fall,Mathematics,Westchester,White Plains,NY,10607,United States,Archbishop Stepinac High School,335940.0,837561
+6495,Inquiry,ab6e24e1-a200-4b1f-aeb9-d9b34cc7377a,2025 Fall,Computer Science,Bucks,Bensalem,PA,19020,United States,Conwell-Egan Catholic High School,391361.0,817437
+6514,Inquiry,ecdd63cb-8433-4667-a88c-b278082bd257,2025 Fall,Computer Science,Berks,Reading,PA,19610,United States,Wilson High School,395190.0,165731
+6552,Inquiry,62b138c5-ba1a-4b46-9286-81c0a4865592,2024 Fall,Computer Science,Richmond,Hephzibah,GA,30815,United States,,,837613
+6558,Inquiry,0780a8f7-3578-4d87-89ed-a5fef4d1388c,2024 Fall,Computer Science,Lehigh,Whitehall,PA,18052,United States,Whitehall High School,391785.0,837617
+6585,Inquiry,1f5f573f-2aa0-4f78-a50a-6e38d7a64b16,2025 Fall,Computer Science,Chester,West Grove,PA,19390,United States,AVON GROVE HIGH SCHOOL,395180.0,837639
+6608,Inquiry,b41d7f1d-34c0-4cb3-ab89-9d9a65b8c2ba,2023 Fall,Computer Science,Pike,Milford,PA,18337,United States,Delaware Valley High School,392635.0,837660
+6772,Inquiry,92337472-ab73-4b95-9c08-83289919b092,2024 Fall,Computer Science,Philadelphia,Philadelphia,PA,19115,United States,Mast Community Charter School,393386.0,837794
+6842,Inquiry,fa82f8c6-6dea-45b1-ac05-e2f1ff02c4ce,2023 Fall,Computer Science,Lehigh,Center Valley,PA,18034,United States,Southern Lehigh High School,390830.0,529209
+6843,Inquiry,82b15f53-76df-4c69-bef9-0050de826eaa,2023 Fall,Computer Science,Essex,Livingston,NJ,07039,United States,Seton Hall Preparatory School,311390.0,837852
+6868,Inquiry,5244058c-124f-42c1-9192-54a4709a5926,2026 Spring,Computer Science,Somerset,Somerset,PA,15501,United States,,,837873
+6899,Inquiry,005727b5-542c-41b3-bef6-994fd87dccf3,2023 Fall,Mathematics,Sussex,Lafayette,NJ,07848,United States,Sussex County Technical School,311409.0,1443
+6936,Inquiry,3c279885-923a-4766-a55f-1d7c3e33c491,2026 Fall,Computer Science,Suffolk,Dix Hills,NY,11746,United States,Commack High School,331453.0,837931
+6939,Inquiry,1cb2b2ab-0792-4cc1-aba1-bdcfcf6ef6d9,2022 Fall,Computer Science,Montgomery,Willow Grove,PA,19090,United States,UPPER DUBLIN HIGH SCHOOL,391415.0,837933
+6944,Inquiry,b964535f-d97d-4a34-bb2a-1cdd49196b85,2025 Fall,Computer Science,Sussex,Laurel,DE,19956,United States,Sussex Central High School,80050.0,837938
+6975,Inquiry,b1a11483-d818-40fc-8861-9ac68475e96a,2024 Fall,Computer Science,Schuylkill,Pottsville,PA,17901,United States,Minersville Area High School,392690.0,837965
+7043,Inquiry,07061b53-605c-43ab-96f5-0c9cc0afdd7b,2024 Fall,Computer Science,Essex,Newark,NJ,07112,United States,Technology High School,310933.0,838019
+7061,Inquiry,7ea06bfc-f3bd-429c-98c6-2d852c9e7c7d,2026 Fall,Computer Science,Nassau,Valley Stream,NY,11580,United States,Valley Stream South High School,335712.0,838035
+7068,Inquiry,a643ab7c-bb31-4b7c-b738-6d0bfb82c243,2025 Fall,Computer Science,Northampton,Bethlehem,PA,18020,United States,Freedom High School,390322.0,427559
+7102,Inquiry,1162fbe1-70de-4ccd-8759-feed57d5c9b4,2025 Fall,Computer Science,Somerset,Somerset,NJ,08873,United States,An-Noor Academy and Darul-Huda Institute,311226.0,838071
+7111,Inquiry,3c63f5bb-2f88-4f68-a453-54707036977a,2023 Fall,Computer Science,Northampton,Easton,PA,18040,United States,Easton Area High School,391130.0,505364
+7149,Inquiry,d3ce5fe2-45ab-4d55-9f94-d6c2bcd25862,2024 Fall,Computer Science,Montgomery,Collegeville,PA,19426,United States,Spring-Ford High School,394300.0,302085
+7160,Inquiry,5c9e40e3-e032-4802-85c3-7729bd5313af,2025 Fall,Mathematics,Wayne,Waymart,PA,18472,United States,Western Wayne High School,392085.0,838115
+7171,Inquiry,411e0673-17c8-4271-b4c4-bddc1498ce08,2024 Fall,Computer Science,Delaware,Garnet Valley,PA,19060,United States,GARNET VALLEY HIGH SCHOOL,391537.0,838126
+7196,Inquiry,3dc63976-2fbf-4cff-aac7-69115a968577,2025 Fall,Computer Science,Essex,Orange,NJ,07050,United States,Orange High School,311060.0,838147
+7227,Inquiry,4a1812df-e790-4924-ab14-8cf2bb3d91af,2026 Fall,Mathematics,Jefferson,Louisville,KY,40216,United States,,,838175
+7266,Inquiry,99083aca-46f5-4ffd-9505-989082ba08f2,2025 Fall,Computer Science,Bronx,Nyc,NY,10475,United States,Marble Hill School For International Studies,330562.0,838208
+7287,Inquiry,4d129bad-cf4a-49ed-b6b0-8c5cb4235040,2026 Fall,Computer Science,,Livingston,NJ,02039,United States,Livingston High School,310705.0,838225
+7302,Inquiry,ba50d4fe-f40a-433a-b29b-86be2f9a015b,2022 Fall,Mathematics,Lehigh,Orefield,PA,18069,United States,Parkland High School,393125.0,838235
+7313,Inquiry,2b5d962d-051a-49c2-a70e-e1c7e5d9d7a2,2025 Fall,Mathematics,Northampton,Walnutport,PA,18088,United States,Northampton Area High School,393035.0,838244
+7340,Inquiry,3f8567bd-b2bf-4a3e-9a44-166229d1670c,2024 Fall,Computer Science,Tarrant,Arlington,TX,76018,United States,,,838267
+7345,Inquiry,7987519f-ef6f-4d0b-8b5f-fb5806d226b0,2022 Fall,Computer Science,Morris,Denville,NJ,07834,United States,Parsippany Hills High School,311079.0,838272
+7386,Inquiry,ad31491e-98c7-4834-bc8e-7ba1ac98d121,2025 Fall,Computer Science,Montgomery,Phoenixville,PA,19460,United States,Spring-Ford High School,394300.0,838306
+7391,Inquiry,56990d75-225f-4336-a5b0-7e260115c7e0,2023 Fall,Computer Science,Bergen,Ramsey,NJ,07446,United States,Don Bosco Preparatory High School,311285.0,192338
+7440,Inquiry,70e9fa2e-a9cc-4612-8e3f-fa0f56809219,2025 Spring,Computer Science,Somerset,Bound Brook,NJ,08805,United States,,,838351
+7458,Inquiry,2410a535-d36d-4e07-a01b-5207ec0b92c6,2024 Fall,Computer Science,Lehigh,Bethlehem,PA,18018,United States,Executive Education Academy,390022.0,838368
+7471,Inquiry,b2754c3c-fa33-4b37-a878-26189ff7fc58,2023 Fall,Computer Science,Essex,Newark,NJ,07103,United States,North Star Academy College Preparatory High School Lincoln Park,310016.0,838378
+7475,Inquiry,34faebbf-1374-4e55-b900-fb8aa25f2222,2025 Fall,Computer Science,Lehigh,Whitehall,PA,18052,United States,Whitehall High School,391785.0,838380
+7526,Inquiry,2e38952b-e3ab-4f7c-acf7-f5edbf9bd1f4,2022 Fall,Computer Science,Montgomery,Wayne,PA,19087,United States,Archbishop Carroll High School,394131.0,838424
+7535,Inquiry,2608d2b3-a789-4ab2-99aa-7307558d76f6,2024 Fall,Computer Science,Atlantic,Mays Landing,NJ,08330,United States,Oakcrest High School,310758.0,838432
+7593,Inquiry,a31c52ef-2d32-44a9-83be-de2e82209e74,2023 Fall,Computer Science,New Castle,Newark,DE,19702,United States,Saint Mark's High School,80194.0,838470
+7619,Inquiry,006d7816-a0db-4cdd-9694-c0e15e85efae,2025 Fall,Computer Science,Montgomery,Elkins Park,PA,19027,United States,Abington High School,390000.0,374004
+7621,Inquiry,f69c3853-852f-4d1e-bebe-57796d5459bb,2023 Fall,Computer Science,Orange,Orlando,FL,32825,United States,,,838495
+7762,Inquiry,8904c4fe-128a-4014-87c0-7278d1344ec8,2022 Fall,Computer Science,Union,New Columbia,PA,17856,United States,Milton Area Senior High School,392680.0,838618
+7771,Inquiry,c8e4dbd8-a656-414b-bb38-663f2b6f6588,2024 Fall,Computer Science,Middlesex,Edison,NJ,08817,United States,EDISON TOWNSHIP HIGH SCHOOL,310297.0,838626
+7773,Inquiry,487d1578-7701-422d-a2a5-99c0f68a8fbe,2025 Fall,Computer Science,Northampton,Bethlehem,PA,18015,United States,Liberty High School,390325.0,838628
+7792,Inquiry,9ffd6e74-91ee-41d1-8531-fcc3d3ee552c,2024 Fall,Computer Science,Orange,Anaheim,CA,92804,United States,,,838641
+7854,Inquiry,022d641c-002c-48d4-9611-eda9f25179c3,2022 Fall,Computer Science,Leflore,Greenwood,MS,38930,United States,,,838690
+7887,Inquiry,3bb2b7f7-390d-4931-bcf8-0c78513712aa,2024 Fall,Computer Science,Cumberland,Shippensburg,PA,17257,United States,,,838719
+8044,Inquiry,90a7b0b5-c459-47ee-9592-5d03d649c924,2023 Fall,Computer Science,Comanche,Lawton,OK,73501,United States,,,838847
+8048,Inquiry,1a590353-feb2-4e44-b62c-b30f45d2ea64,2026 Fall,Computer Science,Northampton,Easton,PA,18042,United States,Easton Area High School,391130.0,838850
+8050,Inquiry,f004aa0a-05b5-4eaf-9058-19837f28e56a,2026 Spring,Computer Science,Hartford,Hartford,CT,06114,United States,Academy of science and innovation,,838851
+8074,Inquiry,51c06a1c-a0c0-4005-aa0d-ee5dbd9dd1c2,2022 Fall,Computer Science,Lackawanna,Eynon,PA,18403,United States,Valley View High School,390100.0,587294
+8132,Inquiry,1b4b8ee6-7ee3-40cb-aa9c-a10bc5f7437c,2023 Fall,Mathematics,Monroe,Albrightsvlle,PA,18210,United States,Pocono Mountain West High School,394052.0,838918
+8182,Inquiry,224b4408-7267-4dfc-aa90-11d0b0fa1ba1,2023 Fall,Computer Science,Lehigh,Center Valley,PA,18034,United States,Southern Lehigh High School,390830.0,835418
+8259,Inquiry,1e571657-4bab-4c8d-9bee-0e9c626938fc,2024 Fall,Computer Science,Bexar,Helotes,TX,78023,United States,,,839022
+8321,Inquiry,966309fa-4606-48f7-8f91-b294c22b08b3,2023 Fall,Mathematics,Bucks,Dublin,PA,18917,United States,Pennridge High School,393195.0,696302
+8323,Inquiry,f9b58f4c-1b57-45a1-8dbc-61778d207ae5,2024 Fall,Computer Science,King,Bothell,WA,98011,United States,,,839079
+8360,Inquiry,c441674b-4942-4198-a0ba-d6faf3319683,2025 Fall,Computer Science,Richmond,Staten Island,NY,10309,United States,Saint Joseph By-the-Sea High School,335383.0,826769
+8420,Inquiry,d3dfa690-d719-4c6d-99eb-e1f68de82f36,2023 Spring,Mathematics,Northampton,Nazareth,PA,18064,United States,Nazareth Area High School,392860.0,106660
+8440,Inquiry,ebb3cd81-9f74-4716-bfe0-d2441917b2d7,2026 Fall,Computer Science,Northampton,Bethlehem,PA,18020,United States,Freedom High School,390322.0,839174
+8499,Inquiry,3b28c3cb-ce27-4c33-b4a6-35292b5878fa,2022 Fall,Computer Science,Suffolk,E Northport,NY,11731,United States,Northport High School,334205.0,839224
+8518,Inquiry,f343831b-1262-4028-a87b-b3852cfb1d5b,2024 Fall,Computer Science,Montgomery,Willow Grove,PA,19090,United States,Villa Joseph Marie High School,392990.0,839237
+8538,Inquiry,a217d2d2-72b2-413c-9890-a215c811fa71,2022 Fall,Mathematics,Montgomery,Norristown,PA,19401,United States,Norristown Area High School,393020.0,201701
+8567,Inquiry,15e31319-e30e-43b6-8d42-35659c2ba762,2025 Fall,Computer Science,Lehigh,Schnecksville,PA,18078,United States,,,100136
+8640,Inquiry,7fa64c84-d793-4a3c-b915-82fd460dd23e,2025 Fall,Computer Science,Passaic,Passaic,NJ,07055,United States,PASSAIC ACADEMY SCI AND ENGNGR,310053.0,839335
+8659,Inquiry,4b7bf9cb-3346-4f9b-a827-759e69f18103,2024 Fall,Computer Science,Dauphin,Hummelstown,PA,17036,United States,Hershey High School,391765.0,839351
+8687,Inquiry,2776edc5-67bc-437b-bed0-04f964f5c1bd,2023 Fall,Mathematics,Carbon,Bowmanstown,PA,18030,United States,Palmerton Area High School,393140.0,839376
+8716,Inquiry,44bd167e-1bac-4dae-a977-95af7a27dc2d,2026 Fall,Computer Science,Monroe,Saylorsburg,PA,18353,United States,Pleasant Valley High School,390455.0,656303
+8763,Inquiry,8f1e08a2-52da-4882-aeff-0993acd6959c,2024 Fall,Computer Science,Harris,Humble,TX,77338,United States,,,839438
+8791,Inquiry,a9b96983-4657-42e5-8df0-b7f2d3a73071,2024 Fall,Computer Science,Lehigh,Allentown,PA,18104,United States,Parkland High School,393125.0,839461
+8816,Inquiry,a1116ce9-ed02-4a77-8094-b289421b0d30,2024 Fall,Computer Science,Nez Perce,Lapwai,ID,83540,United States,,,839480
+8843,Inquiry,4541d30f-fee6-41da-82c2-dca24a44d30f,2024 Fall,Mathematics,Clermont,Milford,OH,45150,United States,Ohio Virtual Academy,365143.0,839504
+8854,Inquiry,88798f1f-631b-4517-a4fb-d92485934e8c,2026 Fall,Computer Science,Schuylkill,Schuykl Havn,PA,17972,United States,Schuylkill Haven Area High School,394385.0,408234
+8943,Inquiry,f19ef3b5-7def-4f94-9838-13b55c4e0299,2026 Fall,Mathematics,Baltimore,Lutherville Timonium,MD,21093,United States,,,839582
+8978,Inquiry,921d584e-931b-454b-a9f8-52bb9af4fb64,2024 Fall,Computer Science,Northampton,Bethlehem,PA,18015,United States,Allentown Central Catholic High School,390025.0,525333
+9020,Inquiry,8f6816ea-fbd5-4a9d-b7ad-055c0270de9d,2025 Fall,Computer Science,Richmond,Staten Island,NY,10309,United States,TOTTENVILLE HIGH SCHOOL,335405.0,839649
+9025,Inquiry,be6bf465-8293-47e6-8cf0-103641ec2d13,2025 Fall,Mathematics,Montgomery,Royersford,PA,19468,United States,Spring-Ford High School,394300.0,839652
+9057,Inquiry,66d020cb-ebda-4583-aa9b-8dff93d9ca1e,2025 Fall,Computer Science,Lehigh,Whitehall,PA,18052,United States,Whitehall High School,391785.0,839682
+9090,Inquiry,27fbbb37-4df7-4120-9826-d775b17934bd,2024 Fall,Computer Science,Bergen,Englewood,NJ,07631,United States,,,839710
+9133,Inquiry,a09f9756-6edd-4a06-bbdc-d32046f26bbe,2025 Fall,Mathematics,Northampton,Easton,PA,18042,United States,Wilson Area High School,391135.0,839746
+9159,Inquiry,befc1132-51c8-4a02-9f64-c621af8ebeb2,2022 Fall,Computer Science,Palm Beach,Royal Plm Bch,FL,33411,United States,,,839767
+9193,Inquiry,dccf618b-dd26-4977-af07-6b4cb8549ced,2025 Fall,Computer Science,Bucks,Trumbauersville,PA,18970,United States,Quakertown Community Senior High School,394120.0,839795
+9199,Inquiry,0f0e00d3-e250-401a-87c3-4b620f24c1f6,2025 Fall,Computer Science,Queens,Queens Village,NY,11428,United States,Thomas Edison Career and Technical High School,332585.0,839799
+9262,Inquiry,28db47c5-1a00-40a4-9648-dca3adcb7eab,2026 Fall,Mathematics,Montgomery,Gilbertsville,PA,19525,United States,,,554564
+9333,Inquiry,942097d8-7325-419f-aaf5-6a55dd99ca0e,2024 Fall,Computer Science,Northampton,Hellertown,PA,18055,United States,Saucon Valley Senior High School,391745.0,836894
+9379,Inquiry,6f8c2df9-ea22-43c6-ab6f-a025afa7cb9c,2022 Fall,Mathematics,Suffolk,Port Jeff Sta,NY,11776,United States,Comsewogue High School,334587.0,839941
+9411,Inquiry,31ec4586-c41e-40dc-ad1f-7ddc9217751d,2024 Fall,Computer Science,Camden,Pennsauken,NJ,08109,United States,Pennsauken High School,311173.0,455572
+9431,Inquiry,715d8bcb-5013-4d6f-a840-30570551d395,2025 Fall,Computer Science,Northampton,Easton,PA,18045,United States,,,839983
+9439,Inquiry,02bde522-91b8-4b35-9386-f1c88d7ce3bd,2022 Fall,Computer Science,Wilson,Floresville,TX,78114,United States,,,839989
+9472,Inquiry,e7d1c16f-d830-4ee2-b256-88c5970a98e2,2025 Fall,Computer Science,Spotsylvania,Fredericksbrg,VA,22407,United States,Courtland High School,472127.0,840017
+9482,Inquiry,7258fed2-3143-4d20-994f-6e027c12093c,2023 Fall,Computer Science,Prince Georges,Lanham,MD,20706,United States,,,840025
+9521,Inquiry,6c629d3f-b6ab-4a15-b9d0-b996587cbba7,2024 Fall,Computer Science,Harford,Forest Hill,MD,21050,United States,,,840052
+9529,Inquiry,3c277600-35ac-458b-a1ee-8a758d5facca,2024 Fall,Computer Science,Lehigh,Allentown,PA,18104,United States,,,840060
+9564,Inquiry,927753ee-8d8f-42d4-ad74-1ca43d2bdc72,2022 Fall,Mathematics,Hunterdon,Flemington,NJ,08822,United States,Hunterdon Central Regional High School,310380.0,840094
+9634,Inquiry,943ffef3-c923-49f4-ae31-060fc5699a67,2024 Fall,Computer Science,Ouachita,Monroe,LA,71201,United States,,,840149
+9681,Inquiry,c660bf74-ec53-41de-a43b-8668c66d7ea8,2025 Spring,Computer Science,Lehigh,Allentown,PA,18103,United States,Freedom High School,390322.0,840191
+9690,Inquiry,5219c203-d3cb-4556-990e-90fe53243815,2026 Fall,Computer Science,Montgomery,Royersford,PA,19468,United States,Spring-Ford High School,394300.0,295062
+9715,Inquiry,5b76e027-57c7-4efa-8d1a-7004fb845e1e,2025 Fall,Mathematics,Delaware,Folcroft,PA,19032,United States,Academy Park High School,394515.0,840213
+9730,Inquiry,d7802fa5-4ddd-4b80-9f7b-0a1ca4a694b8,2022 Fall,Computer Science,Hendricks,Brownsburg,IN,46112,United States,,,840225
+9782,Inquiry,a8342e16-da60-4e38-947b-c6d95f7e376d,2022 Spring,Computer Science,Northampton,Nazareth,PA,18064,United States,,,840271
+9811,Inquiry,ca763d87-e575-4945-ab3f-f494d7295faf,2023 Spring,Computer Science,Lehigh,Allentown,PA,18104,United States,Parkland High School,393125.0,827508
+9943,Inquiry,ed7b9d98-4925-4205-8e0a-d073c2203131,2023 Fall,Computer Science,Los Angeles,Van Nuys,CA,91405,United States,,,840404
+9971,Inquiry,7077a3a0-06a7-4c61-878d-432e7f500784,2025 Fall,Computer Science,Dallas,Lancaster,TX,75134,United States,Lancaster High School,444010.0,840427
+9975,Inquiry,bb8b8aac-9c59-42d8-a62a-7519f9bdf50b,2023 Fall,Computer Science,Franklin,Frankfort,KY,40601,United States,Anderson County High School,181350.0,840430
+10076,Inquiry,9b47ca03-60c3-46b3-8f49-a42b292cd45b,2022 Fall,Computer Science,Burlington,Willingboro,NJ,08046,United States,Northern Burlington County Regional High School,310252.0,840511
+10081,Inquiry,e4fa7570-f15d-4e7d-8234-a09ef4c7e79e,2022 Fall,Computer Science,Harford,Bel Air,MD,21014,United States,Patterson Mill Middle High School,210239.0,840514
+10092,Inquiry,81a7e95e-65f3-417e-90a8-64efc238543e,2026 Fall,Computer Science,Lehigh,Allentown,PA,18104,United States,Parkland High School,393125.0,840523
+10173,Inquiry,b6e970fe-2e89-43bd-9b9c-d950bb8f16b1,2022 Fall,Computer Science,Lancaster,Lancaster,PA,17603,United States,The Stone Independent School,,840586
+10190,Inquiry,01db11af-7fb0-40ee-ab7e-2d1e732ceb9b,2023 Fall,Computer Science,Delaware,Darby,PA,19023,United States,,,747829
+10198,Inquiry,1507a092-0706-418b-aa3c-7469540b961a,2025 Fall,Mathematics,Richmond,Staten Island,NY,10314,United States,Notre Dame Academy High School,335360.0,840607
+10234,Inquiry,7f42fc5e-3d38-4017-843b-62d23d8abfd3,2025 Fall,Computer Science,Chester,Pottstown,PA,19465,United States,Owen J Roberts High School,394085.0,840637
+10245,Inquiry,b22b7739-f48e-423c-8f56-de29aeb80f7d,2023 Fall,Computer Science,Northampton,Bethlehem,PA,18017,United States,Liberty High School,390325.0,840648
+10254,Inquiry,847a5941-152b-4f48-b779-f716ce2aa7b2,2022 Fall,Computer Science,Collin,Frisco,TX,75035,United States,John P Stevens High School,310787.0,840657
+10387,Inquiry,27a12bd6-8ee0-46e3-98e8-41ae36a92497,2025 Fall,Computer Science,Middlesex,Monmouth Jct,NJ,08852,United States,South Brunswick High School,310802.0,840767
+10463,Inquiry,ab618dbf-189c-46a9-b96f-589f06ac6463,2024 Fall,Computer Science,Northampton,Easton,PA,18042,United States,Easton Area High School,391130.0,823155
+10486,Inquiry,5ccdbfc3-7cad-48b3-b6d0-d55680d207d7,2023 Fall,Computer Science,Hunterdon,Flemington,NJ,08822,United States,Hunterdon Central Regional High School,310380.0,840846
+10492,Inquiry,c2d5698c-d73b-4fb8-912f-1fec0eb3f1a0,2024 Spring,Computer Science,,New York,FL,20200,United States,Burnt Hills-Ballston Lake High School,331140.0,840852
+10506,Inquiry,16e48bf3-11ca-4a4e-b629-144067328467,2024 Fall,Computer Science,Delaware,Wayne,PA,19087,United States,Valley Forge Military Academy and College,2955.0,840864
+10520,Inquiry,fd581916-0278-47ca-90de-f568547c7547,2025 Fall,Computer Science,Lehigh,New Tripoli,PA,18066,United States,Lehigh Christian Academy,,840877
+10549,Inquiry,fc8a0187-7496-4008-9981-6d8ea8ffb0dc,2024 Fall,Computer Science,Yuma,Yuma,AZ,85364,United States,,,840899
+10629,Inquiry,ee0b1f08-72d3-437d-b720-9d342991be77,2022 Fall,Computer Science,Luzerne,Hanover Twp,PA,18706,United States,HOLY REDEEMER HIGH SCHOOL,395275.0,840961
+10634,Inquiry,f847a496-0b97-45d8-95c0-9d563752c86f,2025 Fall,Computer Science,Queens,Jamaica,NY,11434,United States,Thomas Edison Career and Technical High School,332585.0,106875
+10650,Inquiry,143446f7-9582-4639-b46c-d27506541bf8,2024 Fall,Computer Science,Richmond,Staten Island,NY,10303,United States,Port Richmond High School,335365.0,840977
+10662,Inquiry,fd2097cc-9df7-4035-8551-1d9a7b0e4288,2025 Fall,Computer Science,Bucks,Levittown,PA,19056,United States,Neshaminy High School,392145.0,840988
+10663,Inquiry,466513ec-2fb0-4849-9279-4c65ac74b629,2026 Fall,Computer Science,Bucks,Newtown,PA,18940,United States,,,840989
+10679,Inquiry,e95ec77e-5dbd-40ca-b3e1-16699cd76b47,2023 Fall,Computer Science,Berks,Morgantown,PA,19543,United States,Conestoga Christian School,392747.0,841001
+10695,Inquiry,66bfd569-c9a5-4a2a-b745-6a6ebb53d259,2025 Fall,Mathematics,York,York,PA,17408,United States,West York Area High School,395435.0,841015
+10708,Inquiry,c838adba-fb8b-43d9-a216-5340b34b3b1b,2025 Fall,Computer Science,New Castle,Newark,DE,19713,United States,CHRISTIANA HIGH SCHOOL,80113.0,841027
+10742,Inquiry,338fa991-f495-486f-a357-a235c595bf72,2022 Fall,Mathematics,Lehigh,Zionsville,PA,18092,United States,Emmaus High School,391250.0,841057
+10758,Inquiry,8639c57d-3519-44e3-93a1-443350d361a7,2026 Fall,Computer Science,Lackawanna,Clarks Summit,PA,18411,United States,,,841070
+10824,Inquiry,f9fc529d-c025-42ee-8867-5278501059e9,2026 Fall,Computer Science,Nassau,Uniondale,NY,11553,United States,Uniondale High School,335668.0,46455
+10901,Inquiry,16df510d-a418-4163-b41f-16db2869324d,2025 Fall,Computer Science,Kent,Camden Wyo,DE,19934,United States,,,841189
+10922,Inquiry,0df1e291-41ac-4be4-a841-ab6ce949ac7c,2022 Fall,Computer Science,Union,Scotch Plains,NJ,07076,United States,,,830151
+10942,Inquiry,a2bda54b-d81e-4f56-a497-ad27d24b78fb,2022 Fall,Computer Science,Morris,Randolph,NJ,07869,United States,Morris County Vocational School,310281.0,841222
+10970,Inquiry,113439ee-7d1a-4b42-90b8-6b01078beaa4,2024 Fall,Computer Science,Carbon,Jim Thorpe,PA,18229,United States,JIM THORPE AREA HIGH SCHOOL,391945.0,841247
+10972,Inquiry,b174747a-8227-4cf3-89b8-87f2054f98ee,2025 Fall,Computer Science,Lackawanna,Eynon,PA,18403,United States,Valley View High School,390100.0,841248
+11007,Inquiry,eccb4d7d-70b5-4140-84c7-ceb7a770d772,2024 Fall,Computer Science,Kings,Brooklyn,NY,11229,United States,Richard R Green High School of Teaching,333916.0,841277
+11015,Inquiry,70c2f865-540f-456e-bb3a-db14747a516e,2025 Fall,Computer Science,Bucks,Bensalem,PA,19020,United States,CONWELL-EGAN CATHOLIC HIGH SCH,391361.0,14207
+11039,Inquiry,f05bd1e4-a43a-4c15-9879-414d18b9fc59,2026 Fall,Mathematics,Ocean,New Egypt,NJ,08533,United States,Notre Dame High School,311492.0,341472
+11055,Inquiry,4e86a98b-c549-4b35-86e8-ebece7b535cc,2024 Fall,Computer Science,Gloucester,Mickleton,NJ,08056,United States,Gloucester County Institute of Technology,311371.0,825908
+11099,Inquiry,b252e860-4569-4556-aab3-c3baf9fc7e5b,2025 Fall,Computer Science,Lehigh,Allentown,PA,18104,United States,Roberto Clemente Charter School,390033.0,829918
+11187,Inquiry,8d47dcfa-cde3-460a-a79d-b3d0857449b1,2024 Fall,Computer Science,Wayne,Lake Ariel,PA,18436,United States,Western Wayne High School,392085.0,841410
+11245,Inquiry,1611022c-c1c8-4af9-8462-92482e339e19,2025 Fall,Computer Science,Charles,Hughesville,MD,20637,United States,La Plata High School,210685.0,841453
+11261,Inquiry,4247f8ab-6871-468a-94fd-c52cc5001791,2025 Fall,Computer Science,Northampton,Bethlehem,PA,18017,United States,Freedom High School,390322.0,841464
+11276,Inquiry,e58bbf97-c153-4c7d-95e2-d5621e89446a,2023 Fall,Computer Science,York,New Freedom,PA,17349,United States,Susquehannock High School,391545.0,558441
+11297,Inquiry,4cb40bbe-8c07-4ee6-aab7-496bb6424327,2022 Fall,Computer Science,District Of Columbia,Washington,DC,20020,United States,,,841492
+11325,Inquiry,72cd97b1-33c7-4ab5-ade0-fa1743fa67ef,2022 Fall,Computer Science,Berkeley,Bunker Hill,WV,25413,United States,,,841514
+11361,Inquiry,72dfb331-d018-4a78-aee1-37227cd0a252,2024 Fall,Computer Science,Northampton,Bethlehem,PA,18017,United States,Executive Education Academy,390022.0,841546
+11387,Inquiry,52d2f8a2-3e64-497a-8da2-0a5963ca9e03,2024 Fall,Computer Science,Harris,Houston,TX,77058,United States,,,841571
+11410,Inquiry,88037efb-f129-42e0-abc2-14493ffc3dec,2023 Fall,Computer Science,Chester,Phoenixville,PA,19460,United States,Phoenixville Area High School,393580.0,713640
+11425,Inquiry,eb6cc74f-0c2b-4a4c-9793-21517dcf96bb,2025 Fall,Computer Science,Berks,Reading,PA,19604,United States,Reading High School,394170.0,841597
+11428,Inquiry,e4433489-d6ea-4908-af08-96d58ed95832,2025 Fall,Computer Science,Cook,Mt Prospect,IL,60056,United States,Prospect High School,143062.0,841599
+11438,Inquiry,1097e96c-b2b9-4b79-99d7-83d9012167ec,2023 Fall,Computer Science,Lehigh,Allentown,PA,18103,United States,Lincoln Leadership Academy Charter School,390032.0,841607
+11475,Inquiry,0818faf0-1163-469a-844a-24a95112f491,2024 Fall,Computer Science,Santa Barbara,Santa Maria,CA,93458,United States,,,841639
+11496,Inquiry,8adb8c75-5ac5-4d14-9d3d-7d47bd2840da,2023 Fall,Computer Science,Carbon,Palmerton,PA,18071,United States,Palmerton Area High School,393140.0,841656
+11503,Inquiry,5368a3fc-b33b-4a29-8dab-8b94e1d5a7e1,2023 Fall,Computer Science,Cumberland,Bridgeton,NJ,08302,United States,,,841662
+11530,Inquiry,705e22b8-08ef-4169-8ee7-5a2b729633e6,2026 Fall,Computer Science,Suffolk,Mastic Beach,NY,11951,United States,William Floyd High School,333068.0,841686
+11531,Inquiry,6b7f3861-f3eb-4a21-9f60-637994d7382e,2023 Fall,Computer Science,Sussex,Newton,NJ,07860,United States,Newton High School,311000.0,841687
+11532,Inquiry,843ffba1-4e37-4bea-a7bf-6b5cf72bbdd5,2022 Fall,Computer Science,Cape May,Cape May Ch,NJ,08210,United States,Wildwood Catholic High School,311030.0,841688
+11618,Inquiry,70c8ce1b-f2be-41a8-a885-503572332b19,2022 Fall,Computer Science,Middlesex,Perth Amboy,NJ,08861,United States,Perth Amboy High School,311185.0,841749
+11629,Inquiry,14f1bb67-1f12-4835-9a48-0f9b5f366f0c,2025 Fall,Computer Science,Suffolk,Melville,NY,11747,United States,Walt Whitman High School,332495.0,841757
+11632,Inquiry,fc841761-d73c-4d3a-a7bf-312fb212d616,2025 Fall,Computer Science,Philadelphia,Philadelphia,PA,19136,United States,Holy Ghost Preparatory School,390870.0,841760
+11691,Inquiry,673c400a-2164-4719-92dc-5a75c14fd1cb,2024 Fall,Computer Science,Prince Georges,Bowie,MD,20715,United States,,,841806
+11723,Inquiry,6ca101c1-7685-4b15-ac3c-f09c77fdf1d0,2026 Fall,Computer Science,York,York,PA,17401,United States,YORK COUNTY SCH OF TECHNOLOGY,395447.0,841831
+11752,Inquiry,47f154de-99c5-4842-85cb-467ecc32b7b8,2023 Fall,Computer Science,Luzerne,Avoca,PA,18641,United States,Holy Redeemer High School,395275.0,841855
+11756,Inquiry,c97c9c02-960e-4d1c-9cee-4f8440432a3f,2024 Fall,Computer Science,Wayne,Lake Ariel,PA,18436,United States,Western Wayne High School,392085.0,324747
+11794,Inquiry,ef9ac931-7bbb-4c30-bd79-4144cfcc72af,2023 Fall,Mathematics,Monmouth,Manasquan,NJ,08736,United States,Manasquan High School,310745.0,841884
+11797,Inquiry,4b83cc32-efeb-4906-b665-e33d677d9888,2022 Fall,Computer Science,Philadelphia,Philadelphia,PA,19154,United States,Philadelphia Academy Charter High School,393452.0,841887
+11798,Inquiry,e6721ca7-30a3-4e14-9310-fa12b00e721f,2023 Fall,Computer Science,Bell,Belton,TX,76513,United States,Holy Trinity Catholic High School,446924.0,841888
+11843,Inquiry,36072b7f-6831-4ffd-bfec-d5795691cdb9,2022 Fall,Computer Science,San Diego,San Diego,CA,92154,United States,,,841927
+11867,Inquiry,4a755ea9-bf5f-432c-8697-73bb6ffb9e1c,2023 Fall,Mathematics,Suffolk,West Babylon,NY,11704,United States,West Babylon Senior High School,330287.0,841944
+11890,Inquiry,1cdac381-a198-4574-811c-ecffe74996e0,2023 Fall,Computer Science,Montgomery,Silver Spring,MD,20902,United States,,,841962
+12041,Inquiry,a52e8237-f0f0-4090-841b-676c5be3e50e,2026 Fall,Computer Science,Montgomery,Schwenksville,PA,19473,United States,Perkiomen Valley High School,390760.0,842088
+12053,Inquiry,47033e63-cad5-4762-bc86-d4d3e2907d37,2026 Fall,Mathematics,Lancaster,Mount Joy,PA,17552,United States,Donegal High School,392795.0,842098
+12061,Inquiry,aa323912-ca0b-4f59-9faa-ec448aa61646,2026 Fall,Computer Science,Montgomery,Rockville,MD,20851,United States,Richard Montgomery High School,210910.0,842103
+12069,Inquiry,42b83441-23d7-40b6-8717-412d01a31169,2023 Fall,Computer Science,Gloucester,Malaga,NJ,08328,United States,Delsea Regional High School,310403.0,569731
+12126,Inquiry,b0ca647e-0e2f-42c5-a100-af1102ce2ec8,2022 Fall,Mathematics,Brazoria,Brazoria,TX,77422,United States,,,842152
+12194,Inquiry,5f33dbee-c364-4ddb-8cf0-f4e6f1257bfd,2024 Fall,Computer Science,Montgomery,Gilbertsville,PA,19525,United States,Boyertown Area Senior High School,390390.0,489387
+12200,Inquiry,745a0cdd-271a-4260-a6b0-5e71181ee4c6,2025 Fall,Computer Science,Queens,Laurelton,NY,11413,United States,Queens Gateway to Health Sciences Secondary School,332579.0,842216
+12220,Inquiry,c0bc3832-ad74-4aea-888d-571ee37f4968,2022 Fall,Computer Science,Ventura,Oxnard,CA,93030,United States,,,842235
+12229,Inquiry,96d52179-612c-4c07-ad6e-e7c3420b6914,2026 Fall,Computer Science,Clinton,Sabina,OH,45169,United States,,,842243
+12240,Inquiry,90e95495-5284-449c-a1e5-fb4444012934,2023 Fall,Computer Science,Dallas,Lancaster,TX,75146,United States,,,842253
+12268,Inquiry,41848cbe-ef2d-4098-98e9-af1637dcac82,2024 Fall,Mathematics,Anne Arundel,Pasadena,MD,21122,United States,Archbishop Spalding High School,210583.0,842278
+12269,Inquiry,43ce289c-dc01-4a63-a3c9-b4ca2b1d744e,2022 Fall,Computer Science,Montgomery,Elkins Park,PA,19027,United States,Philadelphia-Montgomery Christian Academy,395398.0,508803
+12277,Inquiry,56ea21e3-2532-42ec-a053-35f3ad3f0ef4,2026 Fall,Computer Science,Northampton,Bethlehem,PA,18018,United States,Liberty High School,390325.0,842285
+12309,Inquiry,72f2d310-9af2-44c0-a7a8-01f3728c4c14,2023 Fall,Computer Science,Philadelphia,Philadelphia,PA,19132,United States,Sankofa Freedom Academy Charter School,393518.0,842312
+12365,Inquiry,abf279a2-3ed6-4087-8fd9-2fa00f6fd437,2023 Fall,Computer Science,Camden,Pennsauken,NJ,08109,United States,Pennsauken High School,311173.0,576756
+12369,Inquiry,b0f8acd0-0c5c-4ed7-b3fe-7bbf1b68d9eb,2025 Fall,Computer Science,Philadelphia,Philadelphia,PA,19120,United States,Sankofa Freedom Academy Charter School,393518.0,842359
+12380,Inquiry,a86c4b0a-ae74-4d14-91fa-de59e8d8af38,2025 Fall,Computer Science,Berks,Bernville,PA,19506,United States,Tulpehocken Junior-Senior High School,390280.0,842366
+12525,Inquiry,05a82420-2fd9-4b31-b372-b7b5dff19288,2026 Fall,Computer Science,Berks,Lenhartsville,PA,19534,United States,Hamburg Area High School,391620.0,842474
+12603,Inquiry,6c5f12fc-6756-4d47-afa8-27803eb16223,2025 Fall,Computer Science,Montgomery,Gaithersburg,MD,20878,United States,Quince Orchard High School,210564.0,842532
+12615,Inquiry,8722dbe0-69d8-46b2-93c8-501a95820929,2026 Fall,Computer Science,Monroe,Brodheadsvlle,PA,18322,United States,Pleasant Valley Highschool Brodheadsville PA,,842539
+12642,Inquiry,57c504df-8bc1-47bb-84c3-90b8a5cc6c53,2025 Fall,Computer Science,Philadelphia,Philadelphia,PA,19116,United States,George Washington High School,393323.0,842562
+12699,Inquiry,e412015c-77d4-48dc-b97b-bf6f9cbb16ab,2026 Fall,Computer Science,Northampton,Easton,PA,18045,United States,Notre Dame High School,391133.0,842604
+12703,Inquiry,8e2143c4-7651-4f52-91d8-ad46160448f0,2026 Fall,Computer Science,Adams,Gettysburg,PA,17325,United States,Gettysburg Area High School,391510.0,837537
+12733,Inquiry,eda37fcb-6ecb-43b9-98b8-9e3cf6fd7a1c,2022 Fall,Computer Science,Camden,Pennsauken,NJ,08110,United States,Pennsauken High School,311173.0,842634
+12790,Inquiry,5befbbf1-42cf-4dc1-b79b-d85c9fb5891a,2024 Fall,Computer Science,Montgomery,Lansdale,PA,19446,United States,North Penn High School,392155.0,842682
+12802,Inquiry,a2704815-1166-434c-a279-083b4877f670,2026 Fall,Computer Science,Cumberland,Camp Hill,PA,17011,United States,Cedar Cliff High School,390527.0,842690
+12817,Inquiry,0f580488-6ebd-4934-ad14-7b091bae6d8c,2026 Spring,Computer Science,Lackawanna,Dunmore,PA,18512,United States,HOLY CROSS HIGH SCHOOL,391078.0,842704
+12836,Inquiry,f49836f9-26f8-45b8-b488-bd74229d117e,2023 Fall,Computer Science,Adams,Arendtsville,PA,17303,United States,Biglerville High School,390340.0,842719
+12890,Inquiry,ed007137-01cd-437a-a116-2c2b02d6b82f,2026 Fall,Computer Science,Nassau,Westbury,NY,11590,United States,Kellenberg Memorial High School,334880.0,842767
+12919,Inquiry,2e43de50-322c-4250-bb48-fe20de783a20,2024 Fall,Computer Science,Essex,N Caldwell,NJ,07006,United States,West Essex Senior High School,311579.0,833022
+12924,Inquiry,26db894e-699f-44c2-8bce-905ab699c404,2022 Fall,Computer Science,Franklin,Louisburg,NC,27549,United States,,,842794
+12934,Inquiry,a385e4cb-346d-48b5-a526-b622424f90d6,2023 Fall,Mathematics,Morris,Denville,NJ,07834,United States,Morris County School of Technology,310281.0,419635
+12940,Inquiry,830a21a2-baca-4f24-9db1-5d399a805538,2022 Fall,Computer Science,Essex,Newark,NJ,07112,United States,Science Park High School,310932.0,842808
+13009,Inquiry,485591bc-e4c0-4019-ae59-e7378d23ea7a,2025 Fall,Computer Science,Lehigh,Macungie,PA,18062,United States,Emmaus High School,391250.0,842864
+13020,Inquiry,36587272-bd61-4964-bfe9-216a0914a254,2024 Fall,Computer Science,Lehigh,Germansville,PA,18053,United States,,,833896
+13040,Inquiry,296c1f04-660d-467e-8caf-89b326a50ce5,2023 Fall,Computer Science,Union,Plainfield,NJ,07062,United States,Plainfield High School,311225.0,842891
+13139,Inquiry,289d2278-fdac-4dbc-8cce-6f0920118985,2022 Fall,Computer Science,Montgomery,Wyncote,PA,19095,United States,Cheltenham High School,393280.0,842968
+13144,Inquiry,6d908f53-dd22-406b-a91b-bf1ce6535d6a,2022 Fall,Mathematics,Schuylkill,Schuykl Havn,PA,17972,United States,Blue Mountain High School,390910.0,842972
+13177,Inquiry,33ab6c08-9781-436c-8c82-f3a8e96daa85,2024 Fall,Computer Science,Bronx,Bronx,NY,10468,United States,"CUNY BOROUGH MANHATTAN CC - RM S-300, 199 CHAMBERS ST, NEW YORK, NY",,843001
+13182,Inquiry,851d1a8b-dc2c-4c19-b408-ad789c5d7c87,2024 Fall,Computer Science,Frederick,Winchester,VA,22601,United States,,,843005
+13212,Inquiry,d7496299-0383-4366-8341-5d0d191a58ce,2026 Fall,Computer Science,Nassau,East Rockaway,NY,11518,United States,Lynbrook Senior High School,332935.0,843028
+13291,Inquiry,dae0cbf1-fa47-413c-b68d-450b05e9adf3,2024 Fall,Computer Science,Orange,Montgomery,NY,12549,United States,Valley Central High School,335750.0,843094
+13342,Inquiry,e69857d7-bb6c-40ff-8d77-aa461141e776,2022 Fall,Computer Science,Fairbanks North Star,North Pole,AK,99705,United States,,,843132
+13348,Inquiry,a3dee2bf-fe0c-4523-8d75-628327412bb9,2022 Fall,Mathematics,Middlesex,Edison,NJ,08837,United States,John P Stevens High School,310787.0,843137
+13410,Inquiry,4787afae-5d03-4a60-9f88-41bd5caf16a2,2026 Fall,Computer Science,Berks,Reading,PA,19607,United States,GOVERNOR MIFFLIN SCHOOL DIST,394555.0,843186
+13424,Inquiry,c09d6a76-edb7-415d-bfdd-01ccbafb41b7,2025 Fall,Computer Science,Delaware,Drexel Hill,PA,19026,United States,Upper Darby High School,394965.0,827292
+13443,Inquiry,1ba809a1-0cb3-458c-895c-88ec741d5eba,2024 Fall,Computer Science,Putnam,Brewster,NY,10509,United States,Immaculate High School,70125.0,815817
+13447,Inquiry,1630b22e-a445-445a-89d7-0bacaf246ea1,2026 Fall,Mathematics,Washington,Fredericktown,PA,15333,United States,Bethlehem Center High School,391445.0,843214
+13502,Inquiry,d0d75d6d-bbe1-4f66-aea5-92b28b78de97,2022 Fall,Computer Science,Broward,Plantation,FL,33325,United States,,,843259
+13530,Inquiry,316d8cb6-e0da-41d3-94b8-bd2092528eb1,2025 Fall,Computer Science,Queens,Queens,NY,11435,United States,Hillcrest High School,332557.0,843281
+13561,Inquiry,f89dff8a-0135-41e9-aeee-6e6130be2ecc,2022 Fall,Mathematics,Schuylkill,Orwigsburg,PA,17961,United States,,,811867
+13564,Inquiry,a0d598e3-38df-487f-99ee-269755fa7075,2024 Fall,Computer Science,Luzerne,White Haven,PA,18661,United States,Crestwood High School,395257.0,747108
+13571,Inquiry,9765326f-0288-4033-b631-eb1bbe75a8e3,2024 Fall,Computer Science,Montgomery,Lansdale,PA,19446,United States,,,843310
+13580,Inquiry,155979be-f703-4d8d-bfe6-804cb9fd207b,2025 Fall,Computer Science,Westmoreland,Monessen,PA,15062,United States,Monessen High-Middle School,392700.0,843319
+13596,Inquiry,ba3d2d00-bc4d-4326-a457-1562db7fb3f3,2024 Spring,Computer Science,Northampton,Bethlehem,PA,18020,United States,,,843332
+13601,Inquiry,4cf4d635-0b3b-479c-952e-aa0f05889a58,2023 Fall,Mathematics,Bucks,Warminster,PA,18974,United States,Villa Joseph Marie High School,392990.0,843337
+13625,Inquiry,b83e2c5f-aa45-42a4-a55d-ad13cc96a857,2025 Fall,Computer Science,Lehigh,Allentown,PA,18103,United States,William Allen High School,390020.0,843360
+13681,Inquiry,b6e91fbf-8bc6-49cf-9322-012be160994c,2023 Fall,Computer Science,Prince Georges,Landover,MD,20785,United States,,,843405
+13686,Inquiry,a9cb2e78-9454-419f-aed7-6892a3614736,2025 Fall,Computer Science,Berks,Reading,PA,19601,United States,Berks Catholic High School,394147.0,843409
+13698,Inquiry,77e7a3a0-434f-4dd4-8238-ae0d0aeb2c11,2024 Fall,Computer Science,Essex,Irvington,NJ,07111,United States,Essex County Vocational School,310900.0,843418
+13724,Inquiry,9f857352-4785-4ba3-9827-09876b6511c2,2024 Fall,Computer Science,Lancaster,Lititz,PA,17543,United States,WARWICK HIGH SCHOOL,392300.0,843442
+13736,Inquiry,c7678a52-8d54-48a5-98ab-8139ddb1c56a,2025 Fall,Mathematics,Hartford,East Hartford,CT,06108,United States,"CREC CIVIC LEADERSHIP HIGH SCH, ENFIELD, CT, 06082",70182.0,843449
+13758,Inquiry,31fc02a7-0af5-4fdb-a7c5-c3fe059a6151,2024 Fall,Computer Science,Northampton,Nazareth,PA,18064,United States,Pen Argyl Area High School,393175.0,843468
+13793,Inquiry,384461b1-4ba7-4b55-a3d5-ee43392d7a93,2025 Fall,Computer Science,Monroe,Pocono Summit,PA,18346,United States,Pocono Mountain East High School,394756.0,843499
+13822,Inquiry,bfa4dce3-5581-4a71-8bcb-c01b044f0a55,2024 Fall,Computer Science,Lehigh,Allentown,PA,18102,United States,Louis E Dieruff High School,390038.0,843523
+13864,Inquiry,cab2e555-a713-4c80-b9f4-9eda142b782e,2023 Fall,Computer Science,Payette,New Plymouth,ID,83655,United States,,,843561
+13892,Inquiry,228e1047-b0a3-46cd-b316-39abfd3d718c,2026 Fall,Computer Science,Broome,Johnson City,NY,13790,United States,Johnson City Senior High School,332630.0,843583
+13928,Inquiry,b41fb786-54ed-4dfa-91a3-50b27f9773ac,2025 Fall,Computer Science,Armstrong,Dayton,PA,16222,United States,,,843609
+13929,Inquiry,4530644d-5b78-4b6c-a71b-610e96d3867e,2025 Fall,Computer Science,Montgomery,Lafayette Hl,PA,19444,United States,Plymouth Whitemarsh High School,394040.0,843610
+13942,Inquiry,2c69dbf7-6353-4382-b9e5-afc0cfc27fd2,2022 Fall,Computer Science,Harris,Houston,TX,77029,United States,,,843621
+13975,Inquiry,4164ceba-db8e-4d60-92ff-b1fb058b5f3d,2025 Fall,Computer Science,Northampton,Northampton,PA,18067,United States,Lincoln Leadership Academy Charter School,390032.0,843646
+14006,Inquiry,ca6d586c-8668-4746-ac76-48be8984c87d,2022 Fall,Computer Science,Suffolk,Farmingdale,NY,11735,United States,Farmingdale High School,331880.0,843670
+14034,Inquiry,f886074d-961f-4f2d-a3da-b5a387098a23,2022 Fall,Computer Science,Kern,Rosamond,CA,93560,United States,,,843694
+14035,Inquiry,83e949ef-426d-4b71-8e6f-ebb94ec8eccf,2024 Fall,Computer Science,Camden,Pennsauken,NJ,08110,United States,Pennsauken High School,311173.0,843695
+14064,Inquiry,840fc0df-a05d-417b-beba-4251a2e5d99d,2024 Fall,Computer Science,Lehigh,New Tripoli,PA,18066,United States,Northwestern Lehigh High School,393002.0,843717
+14066,Inquiry,f750aca0-1683-4ac7-8d13-9b6fa0030874,2025 Fall,Computer Science,Bronx,Bronx,NY,10457,United States,,,843719
+14116,Inquiry,6cf97ada-72a7-4886-ae29-d79daea790b3,2022 Fall,Computer Science,Falls,Marlin,TX,76661,United States,,,843756
+14137,Inquiry,1106e5e2-c671-4700-af01-1cefce4f3052,2025 Fall,Computer Science,Maricopa,Mesa,AZ,85205,United States,Mesa High School,30220.0,843773
+14148,Inquiry,1e7a5a39-ccea-4fe4-b59c-e0c25fb659ae,2025 Fall,Computer Science,Sumter,Webster,FL,33597,United States,South Sumter High School,100195.0,843781
+14162,Inquiry,47183c78-c659-48bc-81e2-807c3d0a4da9,2025 Fall,Mathematics,Montgomery,Harleysville,PA,19438,United States,Souderton Area High School,394635.0,843790
+14209,Inquiry,2c09ebb0-810b-425e-8eff-1f23c87c3d72,2025 Fall,Computer Science,Northampton,Bethlehem,PA,18018,United States,Liberty High School,390325.0,843828
+14217,Inquiry,42e9ad76-cc92-423c-a30e-7939772b30a0,2024 Fall,Computer Science,Warren,Phillipsburg,NJ,08865,United States,Phillipsburg High School,311200.0,300865
+14275,Inquiry,24febc27-2628-41f8-b9ac-dac5bc3e7b38,2025 Fall,Computer Science,Northampton,Bethlehem,PA,18020,United States,Nazareth Area High School,392860.0,727662
+14302,Inquiry,734ac1ef-2f35-47e7-a714-c660f5d16939,2024 Fall,Computer Science,Montgomery,Gilbertsville,PA,19525,United States,Boyertown Area Senior High School,390390.0,843906
+14336,Inquiry,b4acc2bc-26c4-4d5e-9e7e-8c5e63101dbc,2024 Fall,Computer Science,District Of Columbia,Washington,DC,20019,United States,,,843936
+14379,Inquiry,6b350cc5-7517-41c1-a5a9-228dcd62c266,2022 Fall,Mathematics,Westmoreland,Irwin,PA,15642,United States,Norwin High School,391895.0,843971
+14477,Inquiry,8e6ebaa0-d155-410c-9271-e3868090e281,2024 Fall,Mathematics,Lehigh,Zionsville,PA,18092,United States,Emmaus High School,391250.0,841057
+14487,Inquiry,e90b062f-8170-49be-a32a-9a33c692f294,2024 Fall,Computer Science,Berrien,Saint Joseph,MI,49085,United States,,,844053
+14527,Inquiry,66954233-15d5-464e-b409-d0da74532bd3,2024 Fall,Computer Science,Schuylkill,Frackville,PA,17931,United States,Nativity Bvm High School,394095.0,844083
+14536,Inquiry,a5cb2f2f-a3a3-455b-95b3-cac5ab4d65b9,2024 Fall,Mathematics,Monroe,Effort,PA,18330,United States,Pleasant Valley High School,390455.0,844090
+14541,Inquiry,a2abd5dd-d1b0-4c4e-986d-71381a83323b,2023 Fall,Computer Science,Schuylkill,Barnesville,PA,18214,United States,Mahanoy Area High School,392355.0,844095
+14544,Inquiry,0a2cbf70-9046-4d12-8457-f05702a07131,2025 Fall,Computer Science,Philadelphia,Philadelphia,PA,19116,United States,Philadelphia Academy Charter High School,393452.0,570212
+14548,Inquiry,b21995c0-d1c2-4525-8a04-aba1d6d7cf6c,2023 Fall,Mathematics,Northampton,Bethlehem,PA,18020,United States,Lehigh Valley Charter High School for the Arts,390324.0,844099
+14563,Inquiry,783eb69d-f6ef-4af5-bb72-017decab3cc5,2026 Fall,Computer Science,Northampton,Bethlehem,PA,18017,United States,Home School Clearinghouse (Internal),970000.0,844112
+14582,Inquiry,c3766585-f29a-4939-8e45-015b78570e09,2026 Fall,Mathematics,Northampton,Bethlehem,PA,18017,United States,Liberty High School,390325.0,844129
+14605,Inquiry,4a24df49-3572-4163-975f-b764590a158a,2024 Fall,Computer Science,Carroll,Westminster,MD,21158,United States,,,844148
+14612,Inquiry,dd958cd8-c409-464d-b9cc-e08026b485de,2022 Fall,Computer Science,Bucks,Warrington,PA,18976,United States,Central Bucks-South High School,394992.0,844154
+14616,Inquiry,6635068d-39ea-4e46-95f7-2c6111d25c9f,2024 Fall,Computer Science,Lehigh,Macungie,PA,18062,United States,,,831191
+14618,Inquiry,53d59f59-a860-4d63-9201-0f201c6a5824,2022 Fall,Computer Science,Passaic,Paterson,NJ,07501,United States,Passaic County Technical Institute,311120.0,844157
+14658,Inquiry,bb652b78-d66b-444f-9913-66fed0a205a7,2022 Fall,Computer Science,Northampton,Easton,PA,18042,United States,Wilson Area High School,391135.0,168718
+14667,Inquiry,a5fd55e2-7212-488b-90d9-22c331ad6d2c,2025 Fall,Computer Science,Nassau,Westbury,NY,11590,United States,Carle Place High School,331230.0,844191
+14755,Inquiry,1780d5c0-a4b1-4fcf-b1b1-8890c1c01844,2023 Fall,Computer Science,Northampton,Catasauqua,PA,18032,United States,Catasauqua High School,390590.0,186096
+14830,Inquiry,14a05407-0c5f-42d7-8a6b-b3efea8b51c4,2023 Fall,Computer Science,Schuylkill,Tamaqua,PA,18252,United States,Tamagua Area High School,,844328
+14839,Inquiry,3f1c3bff-dff6-4d11-917b-7e9999a47b9d,2025 Fall,Computer Science,Middlesex,Parlin,NJ,08859,United States,Saint Joseph's High School,310790.0,610628
+14840,Inquiry,fa113aa8-1ff6-42f3-9939-9d3d1a3ce697,2025 Spring,Computer Science,Lehigh,Allentown,PA,18104,United States,,,844335
+14846,Inquiry,f482c7dc-b7a8-40c5-9335-0ae88d2a9907,2024 Fall,Computer Science,Lancaster,Elizabethtown,PA,17022,United States,Elizabethtown Area High School,391200.0,584413
+14858,Inquiry,d8b23a17-3056-4fa6-b474-5f5d30f3b035,2025 Fall,Computer Science,Northampton,Nazareth,PA,18064,United States,Nazareth Area High School,392860.0,844350
+14865,Inquiry,788ab896-c6b5-46cd-bb04-1f846cd052e8,2024 Fall,Computer Science,Hall,Flowery Br,GA,30542,United States,,,844357
+14918,Inquiry,53936d22-8749-4bd9-9d2a-692fac1d0efd,2024 Fall,Computer Science,Montgomery,Clarksburg,MD,20871,United States,,,844398
+14978,Inquiry,e6672d3c-8781-44f2-a6ee-2213e7c68dac,2025 Fall,Computer Science,Mercer,East Windsor,NJ,08520,United States,Holy Ghost Preparatory School,390870.0,844447
+15125,Inquiry,f9039550-ba48-4242-8966-9f86f280f8d0,2026 Fall,Computer Science,Lehigh,Allentown,PA,18103,United States,Salisbury High School,390039.0,690241
+15139,Inquiry,cddbbfb5-3bbc-493b-8582-207334763699,2026 Fall,Computer Science,Berks,Boyertown,PA,19512,United States,BOYERTOWN AREA SENIOR HS,390390.0,844579
+15164,Inquiry,b2cb92a9-fb56-4834-8394-36a7c746b99c,2025 Fall,Computer Science,Suffolk,Wyandanch,NY,11798,United States,Saint John the Baptist Diocesan High School,335898.0,844602
+15199,Inquiry,04004e86-a84b-4734-904b-c6128f868012,2025 Fall,Computer Science,Lehigh,Allentown,PA,18104,United States,Parkland High School,393125.0,426741
+15223,Inquiry,68654fab-146b-422c-af9d-a869d0657f75,2022 Fall,Computer Science,Camden,Pennsauken,NJ,08110,United States,Pennsauken High School,311173.0,844648
+15318,Inquiry,da22a9a6-dc1c-4cde-8fc6-9f6211887ec8,2025 Fall,Computer Science,Montgomery,Hatfield,PA,19440,United States,North Penn High School,392155.0,844723
+15375,Inquiry,adee8ca1-758c-4cb7-8ff2-6ee111592b1e,2024 Fall,Computer Science,Bucks,Bensalem,PA,19020,United States,,,844769
+15401,Inquiry,ebc61444-85ed-4d7f-9ca7-d527fc1bf687,2026 Fall,Computer Science,New Castle,Middletown,DE,19709,United States,Middletown High School,80092.0,844793
+15423,Inquiry,fec0863a-5808-40d8-b0a6-6c6f1fa3a4c9,2024 Fall,Mathematics,District Of Columbia,Washington,DC,20017,United States,,,844812
+15438,Inquiry,75e999c1-1e01-4e2c-81ed-ce194b0f1bf0,2024 Fall,Computer Science,Lawrence,Newhebron,MS,39140,United States,,,844825
+15447,Inquiry,4f25307c-ebfe-4c20-9332-aeed3b12b9ff,2023 Fall,Mathematics,Philadelphia,Philadelphia,PA,19135,United States,Franklin Learning Center,393311.0,404150
+15484,Inquiry,eac0eb4e-66bf-4b79-a053-a3965d24319a,2022 Fall,Computer Science,Philadelphia,Philadelphia,PA,19138,United States,Multi-Cultural Academy Charter School,393393.0,844860
+15485,Inquiry,4b549b51-aa92-4725-aefd-aac3683a0f42,2024 Fall,Mathematics,Luzerne,Pittston,PA,18640,United States,PITTSTON AREA HIGH SCHOOL,395417.0,844861
+15490,Inquiry,47d94c4d-d3fe-49bb-bb53-8bd34ab4cd21,2025 Fall,Mathematics,Cumberland,Mechanicsburg,PA,17050,United States,Cumberland Valley High School,392545.0,844866
+15537,Inquiry,7c273d86-d526-40b8-b7c8-4014876c231f,2023 Fall,Computer Science,Middlesex,Fords,NJ,08863,United States,Woodbridge High School,311625.0,844906
+15545,Inquiry,24f77f8c-f804-4464-948a-9e58a59f24d3,2025 Fall,Computer Science,Northampton,Bethlehem,PA,18015,United States,Lincoln Leadership Academy Charter School,390032.0,832245
+15551,Inquiry,1d47f347-cdf4-40fc-94b0-a3e266ff3ab3,2023 Fall,Computer Science,Franklin,Fayetteville,PA,17222,United States,Chambersburg Area Senior High School,390603.0,844916
+15584,Inquiry,5af07d34-d844-4362-8a89-f9e07893e5cf,2024 Fall,Computer Science,Philadelphia,Philadelphia,PA,19150,United States,Hill-Freedman World Academy,393230.0,844945
+15585,Inquiry,855d5a3a-2813-48fd-b584-87b660dd1aed,2023 Fall,Computer Science,Cumberland,Vineland,NJ,08361,United States,Our Lady Of Mercy Academy,310996.0,844946
+15629,Inquiry,bb58c58f-1c00-47c9-8849-a97e1524a300,2023 Fall,Computer Science,Bronx,Bronx,NY,10475,United States,,,844978
+15632,Inquiry,e8191c06-1cff-483d-8c16-030acf6b3f15,2024 Fall,Computer Science,Dauphin,Harrisburg,PA,17111,United States,,,844979
+15634,Inquiry,7f605b80-1443-4ab3-8263-0c5d5e39f7b4,2024 Fall,Mathematics,Montgomery,Jenkintown,PA,19046,United States,,,827737
+15651,Inquiry,5326fb20-05eb-4ec9-b779-0dd3673a1be2,2023 Fall,Computer Science,Philadelphia,Philadelphia,PA,19140,United States,Nueva Esperanza Academy Charter High School,393413.0,844994
+15731,Inquiry,cbd85c29-3d82-486f-97dd-f0d03f1427ca,2026 Fall,Computer Science,Fayette,Fayette,AL,35555,United States,,,845056
+15735,Inquiry,f96362cb-a339-4086-bb61-6d81432c0956,2026 Fall,Computer Science,Nassau,Farmingdale,NY,11735,United States,Farmingdale High School,331880.0,845060
+15758,Inquiry,0aa89263-9b60-4054-822d-9c19d02664ac,2025 Fall,Mathematics,Bucks,Southampton,PA,18966,United States,Council Rock High School South,391790.0,222971
+15777,Inquiry,4317bd28-ea0e-4ace-b7b6-79a635b7068d,2024 Fall,Computer Science,Bucks,Ivyland,PA,18974,United States,William Tennent High School,391980.0,837787
+15823,Inquiry,c5433c49-8f0c-4be1-a3c2-8f5d193d6993,2025 Fall,Computer Science,Monmouth,Long Branch,NJ,07740,United States,CHRISTIAN BROTHERS ACADEMY,310693.0,845122
+15834,Inquiry,549f8695-0a5a-4328-aa4a-f4fc18209cbb,2023 Fall,Computer Science,Nassau,Elmont,NY,11003,United States,,,845131
+15835,Inquiry,26007135-7cc8-4de1-afe8-077aa4a4bd67,2025 Fall,Computer Science,Rockland,Valley Cottage,NY,10989,United States,Nyack High School,334255.0,845132
+15837,Inquiry,834e77f4-2119-4ad4-92ce-3abd793ba761,2025 Fall,Computer Science,Hillsborough,Seffner,FL,33584,United States,,,845134
+15842,Inquiry,05e45c70-013c-41b1-b5c2-502c2b573a81,2022 Fall,Mathematics,Bucks,Dublin,PA,18917,United States,Pennridge High School,393195.0,845137
+15849,Inquiry,7d2d461e-aabc-4f58-8898-cee68b2ea653,2025 Fall,Computer Science,Nassau,Massapequa Pk,NY,11762,United States,Massapequa High School,333060.0,845141
+15873,Inquiry,917be3b8-52ea-46c5-964a-544bfd548d2e,2024 Fall,Computer Science,Lebanon,Lebanon,PA,17042,United States,CEDAR CREST HIGH SCHOOL,390855.0,845160
+15882,Inquiry,d7fa6d40-bf7b-4be2-8ea2-802f67c35245,2023 Fall,Mathematics,Lancaster,Lancaster,PA,17601,United States,Hempfield High School,392140.0,769951
+15913,Inquiry,b56d49dc-f6fe-40cc-a4fe-e33bad8635e4,2024 Fall,Mathematics,Lehigh,Allentown,PA,18104,United States,Pennsylvania Virtual Charter School,393032.0,845190
+15935,Inquiry,69aa6549-dcb4-47e6-a34a-cbe4071e04aa,2026 Fall,Computer Science,,Allentown,PA,18107,United States,Louis E Dieruff High School,390038.0,845210
+15939,Inquiry,696b96a6-9e0b-4618-bd33-5556f3b593cc,2026 Fall,Computer Science,Passaic,Wayne,NJ,07470,United States,Mary Help of Christians Academy,310485.0,835074
+15971,Inquiry,0bdfe26d-0513-4e6b-b5ba-90465f4100d2,2023 Spring,Computer Science,Richmond,Staten Island,NY,10312,United States,Tottenville High School,335405.0,845239
+15978,Inquiry,b124be4a-9630-4070-a69d-c05492b57a44,2023 Fall,Computer Science,Morris,Denville,NJ,07834,United States,Morris Knolls High School,311321.0,845245
+15980,Inquiry,383e816a-7c74-488a-bb87-e2c1711bf993,2026 Fall,Computer Science,Lehigh,Allentown,PA,18102,United States,"Bridgeview Academy of Health, Science, Innovation, and Technology (Building 21)",390018.0,845247
+16042,Inquiry,a2e6a917-2c08-44db-8540-de1bfecec682,2023 Fall,Computer Science,Philadelphia,Philadelphia,PA,19114,United States,Arts Academy at Benjamin Rush High School,393394.0,845302
+16050,Inquiry,2509aae3-cb2c-4816-a08c-f2ea102aec23,2022 Fall,Computer Science,Baltimore,Essex,MD,21221,United States,,,845307
+16053,Inquiry,e6df8e4d-7bb9-4cde-9e59-19055f955f3c,2022 Fall,Computer Science,Camden,Collingswood,NJ,08108,United States,Collingswood High School,310250.0,845310
+16055,Inquiry,26d03a58-6e65-47c1-8507-7bda0f210c6a,2024 Fall,Computer Science,Nassau,Rockville Ctr,NY,11570,United States,,,845311
+16056,Inquiry,79c41766-9132-4f88-b00e-8709218bc739,2023 Fall,Computer Science,Saint Louis,Black Jack,MO,63033,United States,,,845312
+16154,Inquiry,6ce3694a-bb7b-4342-a818-f703bfabcacd,2026 Fall,Computer Science,Suffolk,Amityville,NY,11701,United States,Amityville Memorial High School,330155.0,845391
+16190,Inquiry,67b5bbc7-08be-4863-9c69-6fb4d046cf88,2022 Fall,Computer Science,Lehigh,Allentown,PA,18102,United States,William Allen High School,390020.0,845422
+16196,Inquiry,2e4cb34c-a431-4878-9ae9-0c1da7183454,2024 Fall,Computer Science,Lehigh,Allentown,PA,18104,United States,William Allen High School,390020.0,845427
+16227,Inquiry,08bb6da9-15c7-40df-a398-4ac9824cecc0,2026 Fall,Computer Science,Dauphin,Harrisburg,PA,17111,United States,Dauphin County Technical School,391647.0,845452
+16234,Inquiry,eca12ff4-e782-42c2-85c8-e46e28f6ebcb,2025 Fall,Computer Science,Essex,Irvington,NJ,07111,United States,"IRVINGTON HIGH SCHOOL, IRVINGTON, NJ, 07111",310580.0,845458
+16269,Inquiry,2adab852-b3c6-4cea-843b-ef4b3b002d61,2026 Fall,Computer Science,Northampton,Bath,PA,18014,United States,Northampton Area High School,393035.0,845490
+16290,Inquiry,540678bc-ac29-4e9f-98bd-3ce062984a56,2022 Fall,Computer Science,Cook,Chicago,IL,60653,United States,,,845507
+16301,Inquiry,3194c054-a85e-4a6c-9acf-d39aec7f0f9e,2025 Fall,Computer Science,New York,New York,NY,10037,United States,Harlem Children's Zone: Promise Academy HS,333884.0,845514
+16327,Inquiry,e29ab637-cd57-4deb-a73b-b1187a3b1818,2023 Fall,Computer Science,Berks,Reading,PA,19608,United States,Wilson Area High School,391135.0,318157
+16341,Inquiry,936c4b87-8118-47e7-a3c3-8c6b084ca0ed,2025 Fall,Computer Science,Lehigh,Whitehall,PA,18052,United States,WHITEHALL HIGH SCHOOL,391785.0,845540
+16397,Inquiry,fe2cf4c7-ca77-4506-b192-ef6a7a57f113,2024 Fall,Computer Science,Camden,Pennsauken,NJ,08109,United States,Pennsauken HS,311173.0,845586
+16445,Inquiry,310a39e0-1187-440f-99a6-30933f82a9cb,2025 Fall,Computer Science,Mercer,Trenton,NJ,08619,United States,Allentown High School,310000.0,845623
+16469,Inquiry,e0a01da1-4d3e-4d27-898b-7564f8006127,2022 Fall,Computer Science,Lehigh,Allentown,PA,18104,United States,Parkland High School,393125.0,823126
+16489,Inquiry,743a8a31-f0c3-4813-a5aa-ad3189f2799c,2023 Fall,Computer Science,Lehigh,Allentown,PA,18103,United States,Roberto Clemente Charter School,390033.0,845661
+16494,Inquiry,153a8b8f-ee22-45fa-af7d-3783ef085399,2022 Fall,Mathematics,Lehigh,Allentown,PA,18103,United States,Louis E Dieruff High School,390038.0,845666
+16496,Inquiry,8e63f02d-7537-4645-bd60-79c2333ff2c2,2023 Fall,Mathematics,Carroll,Carrollton,GA,30117,United States,,,845668
+16516,Inquiry,79ea9029-379c-4cc3-92b9-88f28aea8c55,2022 Fall,Computer Science,Dauphin,Harrisburg,PA,17109,United States,Dauphin County Technical School,391647.0,845685
+16531,Inquiry,40bb3b6f-b262-430e-a652-8c8d61d7545e,2022 Fall,Computer Science,Fort Bend,Katy,TX,77494,United States,,,845697
+16548,Inquiry,d5eaa1ea-44dd-4db6-b134-ace599a7e09b,2025 Fall,Computer Science,Lehigh,Allentown,PA,18103,United States,Salisbury High School,390039.0,845712
+16572,Inquiry,c29fd5a1-7441-45e8-92d9-5c57a3be3b3a,2024 Fall,Computer Science,,Elizabethtown,KY,42507,United States,,,845731
+16591,Inquiry,9210bf1f-de84-435c-8a2c-1605f80e9956,2026 Fall,Computer Science,Philadelphia,Philadelphia,PA,19114,United States,Holy Ghost Preparatory School,390870.0,845746
+16638,Inquiry,46bf1115-cd12-4446-860f-c3f811a32db8,2022 Fall,Mathematics,Bucks,Churchville,PA,18966,United States,Villa Joseph Marie Girls High School,392990.0,32847
+16672,Inquiry,63e246d7-8e1c-44da-92d0-92da437e7e25,2024 Fall,Computer Science,Collin,Plano,TX,75074,United States,,,845804
+16700,Inquiry,7aba27e5-6cf0-4101-bc30-f49e695f8f1e,2025 Fall,Computer Science,Bucks,Quakertown,PA,18951,United States,Quakertown Community High School,394120.0,845826
+16770,Inquiry,60d87d72-a8bc-4aaf-8457-7b9c01ac60a6,2022 Fall,Computer Science,Kleberg,Kingsville,TX,78363,United States,,,845884
+16788,Inquiry,5bbd58ca-152a-4b4d-8e79-eb1a32e1a0c0,2023 Fall,Computer Science,Lehigh,Center Valley,PA,18034,United States,Southern Lehigh High School,390830.0,845899
+16792,Inquiry,cb456502-ab76-408f-8fd2-3d6cb75af5d2,2024 Fall,Computer Science,Harris,Stafford,TX,77477,United States,,,845903
+16898,Inquiry,44cb9899-63cb-434b-87cc-f986b882e974,2025 Fall,Computer Science,Somerset,N Plainfield,NJ,07060,United States,North Plainfield High School,311020.0,728151
+16935,Inquiry,fa5b0e62-c7f7-4385-b7cd-74dda286aac5,2023 Fall,Computer Science,Luzerne,Wilkes Barre,PA,18702,United States,,,846013
+17094,Inquiry,da574a6e-071f-4037-a999-2c6d64e7fdfb,2026 Fall,Computer Science,Northampton,Bethlehem,PA,18020,United States,Freedom High School,390322.0,846139
+17104,Inquiry,9bd0bf4e-b9d8-4fad-a549-5a6a73552064,2026 Fall,Computer Science,Turner,Ashburn,GA,31714,United States,,,846146
+17112,Inquiry,a255a417-4ee6-4e77-9533-89ba40b8d6ae,2024 Fall,Computer Science,Northampton,Nazareth,PA,18064,United States,Nazareth Area High School,392860.0,846153
+17122,Inquiry,6b710a38-83e6-4908-87f7-2ac7e4f966a8,2024 Fall,Computer Science,Lehigh,Macungie,PA,18062,United States,Emmaus High School,391250.0,846161
+17147,Inquiry,ba120550-1c4c-44d3-9121-680088425b36,2022 Fall,Computer Science,New Castle,Newark,DE,19702,United States,"MOT Charter School, High School Campus",80102.0,846181
+17247,Inquiry,4c27c155-d947-4df8-bb49-23bf0bb6a4a7,2024 Fall,Computer Science,Burlington,Roebling,NJ,08554,United States,,,846270
+17274,Inquiry,675a32c2-47c5-4446-a428-7902312dff4a,2026 Spring,Computer Science,Lehigh,Allentown,PA,18104,United States,Lehigh Valley Academy Regional Charter School,390329.0,846291
+17320,Inquiry,d033d152-82a7-4e8c-81af-7f7fa2875e62,2025 Fall,Mathematics,Atlantic,Galloway,NJ,08205,United States,Absegami High School,310759.0,846325
+17322,Inquiry,2d7a8c02-966f-43c8-8a89-f20c9ec2d3a9,2024 Fall,Computer Science,Montgomery,Hatfield,PA,19440,United States,,,846326
+17328,Inquiry,5fff2a5c-08ad-4650-ac61-f0775b1f5ce2,2025 Fall,Mathematics,Westchester,Croton Hdsn,NY,10520,United States,Croton-Harmon High School,331550.0,846331
+17389,Inquiry,cb60a6ee-cbee-4e31-ac3e-28cc15432320,2026 Fall,Computer Science,Queens,Arverne,NY,11692,United States,Thomas Edison Career and Technical High School,332585.0,846382
+17398,Inquiry,63b9e1ec-ca87-434e-af93-6645e7e0007b,2025 Fall,Computer Science,Queens,Whitestone,NY,11357,United States,Thomas Edison Career and Technical High School,332585.0,846388
+17411,Inquiry,83408d1d-6ccd-4638-9bba-39858529aace,2024 Fall,Computer Science,Gwinnett,Lawrenceville,GA,30044,United States,,,846397
+17419,Inquiry,0a8e2749-ba32-4b5a-a84b-f12391dfc948,2022 Fall,Computer Science,Camden,Cherry Hill,NJ,08003,United States,Cherry Hill High School East,310223.0,846404
+17485,Inquiry,76a6133f-fda2-49f2-b5c8-e2fc8ad4c7e9,2024 Fall,Computer Science,Gloucester,Williamstown,NJ,08094,United States,Saint Augustine Preparatory School,311302.0,846460
+17530,Inquiry,8f14daea-21c5-4516-a2bb-bba737fda502,2025 Fall,Computer Science,Gloucester,Westville,NJ,08093,United States,Deptford Township High School,310003.0,846494
+17576,Inquiry,b66f71fd-49b4-43eb-a5e1-d0857972771d,2023 Fall,Mathematics,Philadelphia,Philadelphia,PA,19145,United States,Philadelphia Military Academy,392793.0,846529
+17594,Inquiry,d69ffefb-547e-472c-a83e-a1b43a8be82a,2022 Fall,Computer Science,Collin,Frisco,TX,75035,United States,,,846543
+17688,Inquiry,08fde1ab-ba80-4b0c-8ac7-bd70b1e6dd53,2026 Fall,Computer Science,Passaic,Woodland Park,NJ,07424,United States,,,846624
+17702,Inquiry,a041dbc6-d301-4183-81c5-707c7bd745c0,2025 Fall,Mathematics,Lehigh,Center Valley,PA,18034,United States,Southern Lehigh High School,390830.0,822118
+17716,Inquiry,7b6c17f6-a8fa-4031-ab4f-4fc927e69b71,2023 Fall,Computer Science,Philadelphia,Philadelphia,PA,19149,United States,New Foundations Charter School,392803.0,846646
+17717,Inquiry,2c571afd-0e67-4c1b-b923-930546574887,2022 Fall,Computer Science,Montgomery,Horsham,PA,19044,United States,HATBORO-HORSHAM HIGH SCHOOL,391695.0,846647
+17722,Inquiry,baef991f-0b34-4afb-8da9-81a56dc02c16,2023 Fall,Computer Science,Northampton,Walnutport,PA,18088,United States,Northampton Area High School,393035.0,846651
+17724,Inquiry,3fe2cd63-0dd7-4693-8870-eb1206650f88,2024 Fall,Computer Science,Nassau,Rockville Ctr,NY,11570,United States,Kellenberg Memorial High School,334880.0,845311
+17806,Inquiry,3338f7ea-d42b-4d6c-9710-7434f2226cb0,2024 Fall,Computer Science,Tangipahoa,Ponchatoula,LA,70454,United States,,,846716
+17848,Inquiry,42243296-a805-4ffe-9b72-b0077324459d,2024 Fall,Mathematics,Richmond,Staten Island,NY,10314,United States,Monsignor Farrell High School,335352.0,438500
+17918,Inquiry,8488a68a-7c2c-4c40-8400-fdf245b6c2e3,2025 Fall,Computer Science,Lehigh,Whitehall,PA,18052,United States,Whitehall High School,391785.0,292752
+18020,Inquiry,44d47cf5-e8fd-49ba-94e3-70e39bf85263,2022 Fall,Computer Science,Lebanon,Fredericksbrg,PA,17026,United States,Northern Lebanon High School,391440.0,846885
+18069,Inquiry,bdbe3382-cb38-44eb-ad6c-35d3e774686c,2025 Fall,Computer Science,Cape May,Ocean View,NJ,08230,United States,Ocean City High School,311045.0,846923
+18078,Inquiry,a530e1d0-25ca-44d5-9be4-166eccc3e193,2022 Fall,Computer Science,Fort Bend,Richmond,TX,77407,United States,,,846930
+18082,Inquiry,3e037533-18f8-47c6-af8f-434aeaf03d1e,2022 Fall,Computer Science,Fairfax,Springfield,VA,22152,United States,Pope John Paul the Great Catholic High School,470720.0,846933
+18102,Inquiry,8e31ce8f-806d-4eb4-a67d-2d8431b4d5b2,2026 Fall,Computer Science,Monroe,E Stroudsburg,PA,18302,United States,Home School Clearinghouse (Internal),970000.0,828177
+18112,Inquiry,43da9fc3-eb44-4753-a694-0144e6c5015d,2024 Fall,Computer Science,Luzerne,Pittston Twp,PA,18640,United States,Pittston Area Senior High School,395417.0,64201
+18113,Inquiry,e8d14910-7aee-4090-bc14-228f5df0176d,2025 Fall,Computer Science,Essex,Newark,NJ,07103,United States,Newark Collegiate Academy,310986.0,846958
+18134,Inquiry,e918e02b-86cb-4350-a83a-8477de9bd913,2024 Fall,Computer Science,Essex,Newark,NJ,07103,United States,,,233013
+18136,Inquiry,cc17a52e-b316-4bab-9c94-97ff4bccb469,2023 Fall,Computer Science,Union,Linden,NJ,07036,United States,Linden High School,310695.0,846978
+18155,Inquiry,3ffebf6f-9548-4276-8505-ba4a134098b3,2024 Fall,Computer Science,Orange,Middletown,NY,10940,United States,Middletown High School,333120.0,846990
+18183,Inquiry,aada624a-4117-4b76-a29a-69c1f5a2f818,2024 Fall,Computer Science,Atlantic,Minotola,NJ,08341,United States,Buena Regional High School,310154.0,847012
+18184,Inquiry,02c702d6-4fd2-4da9-9c7e-776149d599ba,2025 Fall,Mathematics,Northampton,Easton,PA,18042,United States,Easton Area High School,391130.0,148702
+18307,Inquiry,5b76b307-45f0-4a7b-afb5-10cf61d570b2,2026 Spring,Computer Science,Lehigh,Allentown,PA,18102,United States,Louis E. Dieruff High School,390038.0,847113
+18314,Inquiry,f319d623-c5c1-4cc8-9e6d-15e0654834e1,2024 Fall,Computer Science,Nassau,Massapequa,NY,11758,United States,Massapequa High School,333060.0,847117
+18343,Inquiry,78b56f2c-3b93-474e-bb46-a44348f6a78f,2024 Fall,Computer Science,Essex,Newark,NJ,07103,United States,Bard High School Early College,310901.0,847142
+18376,Inquiry,45739624-fa5e-4668-a17b-6e654b85ea7a,2023 Fall,Computer Science,Lehigh,Allentown,PA,18104,United States,Louis E Dieruff High School,390038.0,847170
+18403,Inquiry,85e9b65b-5a9b-419c-ba91-207decbd51ce,2024 Fall,Computer Science,Union,Elizabeth,NJ,07208,United States,Elizabeth High School,310305.0,847193
+18446,Inquiry,bd82d678-5bbc-4f28-8b7a-5cc106767477,2024 Fall,Mathematics,Richmond,Staten Island,NY,10306,United States,New Dorp High School,335355.0,847227
+18447,Inquiry,b7b49390-8656-45e9-b2c4-64c612a79fb5,2024 Fall,Computer Science,Middlesex,Durham,CT,06422,United States,,,847228
+18448,Inquiry,eb959d4e-2b08-4765-9df3-f2ce42030680,2026 Fall,Computer Science,Lehigh,Whitehall,PA,18052,United States,Whitehall High School,391785.0,847229
+18480,Inquiry,fa411b30-7aab-4284-8895-190b0d6d95d1,2022 Fall,Mathematics,Westchester,New Rochelle,NY,10805,United States,New Rochelle High School 1,333366.0,847254
+18492,Inquiry,0f88b302-1284-4a12-ad44-93cf3396a9df,2024 Fall,Computer Science,Poweshiek,Grinnell,IA,50112,United States,,,847264
+18502,Inquiry,7d548f0e-d63b-47ea-a906-15b3f2f06a4a,2026 Fall,Computer Science,Northampton,Nazareth,PA,18064,United States,,,817230
+18527,Inquiry,e8d74a8a-ee89-4438-8a44-350b8886fb31,2026 Fall,Computer Science,Nassau,Manhasset,NY,11030,United States,Manhasset High School,333010.0,499001
+18529,Inquiry,a5c3dab3-1e18-4f45-bfcd-f0e20bfca7e8,2025 Fall,Computer Science,Philadelphia,Philadelphia,PA,19116,United States,Archbishop Wood High School,395032.0,826637
+18574,Inquiry,8ba3f032-d19c-4131-b9cc-723d5d35dc4f,2022 Fall,Mathematics,Camden,W Colls Hgts,NJ,08059,United States,HADDON TOWNSHIP HIGH SCHOOL,311594.0,847321
+18598,Inquiry,74a28d36-1099-4394-91e2-74a42000f1c8,2024 Fall,Computer Science,Philadelphia,Philadelphia,PA,19141,United States,Parkway Center City High School,393448.0,299558
+18645,Inquiry,1d3bc173-8453-44e1-a92d-47431718fd1a,2023 Fall,Computer Science,Hudson,Kearny,NJ,07032,United States,,,847372
+18697,Inquiry,e8af3754-723b-4ad1-8b6e-d4541930d650,2024 Fall,Computer Science,Montgomery,Norristown,PA,19401,United States,Norristown Area High School,393020.0,847416
+18718,Inquiry,a0baee7b-dc93-4218-89de-238ad9e37c41,2024 Fall,Computer Science,Alachua,Gainesville,FL,32641,United States,,,847435
+18765,Inquiry,65b33ecb-9747-420a-b022-866a6bca8b46,2024 Fall,Computer Science,Bucks,Langhorne,PA,19047,United States,Notre Dame High School,311492.0,337218
+18769,Inquiry,71c02552-06c7-4b0f-a158-8e9586d35475,2022 Fall,Computer Science,Bucks,Pipersville,PA,18947,United States,Central Bucks High School West,391045.0,588420
+18788,Inquiry,c9dedc93-f5d7-42ec-b947-49ee47574ae1,2024 Spring,Computer Science,Berks,Kempton,PA,19529,United States,Kutztown Area High School,392075.0,194454
+18911,Inquiry,f134baa7-17c0-40a5-b3db-d2206de29197,2023 Fall,Mathematics,Dauphin,Harrisburg,PA,17111,United States,Central Dauphin High School,391645.0,847592
+18968,Inquiry,459a76d9-a540-4827-a918-e3f102dda669,2026 Fall,Computer Science,Berks,Mohnton,PA,19540,United States,Governor Mifflin Senior High School,394555.0,339313
+18972,Inquiry,2b44a76a-6918-4ef2-843b-7db984efab0b,2026 Fall,Mathematics,Lehigh,Slatington,PA,18080,United States,Northern Lehigh High School,394600.0,216505
+18977,Inquiry,a238df5e-1be4-4830-955f-3a0e9c3e67aa,2025 Fall,Computer Science,Lehigh,Allentown,PA,18103,United States,Building 21 Allentown,390018.0,832458
+19026,Inquiry,726281df-03aa-49d6-ab46-e1506bd406dc,2024 Fall,Mathematics,Lehigh,Zionsville,PA,18092,United States,Southern Leigh High School,,847676
+19029,Inquiry,a86d2052-c2c0-4a5d-a29e-64533522f275,2023 Fall,Computer Science,Webb,Laredo,TX,78046,United States,,,847679
+19035,Inquiry,d276b58e-13fd-4307-a969-340935d80aa4,2023 Fall,Computer Science,Bergen,Demarest,NJ,07627,United States,Northern Valley Regional High School at Demarest,310265.0,847684
+19094,Inquiry,1b1abccf-8b76-4689-b194-12680a82f071,2026 Fall,Computer Science,Queens,Rosedale,NY,11422,United States,Thomas Edison Career and Technical High School,332585.0,847731
+19111,Inquiry,5bfe3d61-643e-4138-b1ce-0a5b1d86b9dd,2023 Fall,Computer Science,Union,Westfield,NJ,07090,United States,Westfield High School,311585.0,783677
+19115,Inquiry,5f216b05-435a-4647-a10d-1cc8dbcd3c6e,2024 Fall,Computer Science,Philadelphia,Philadelphia,PA,19120,United States,International Christian High School,393272.0,442681
+19126,Inquiry,717ffdbf-88e1-4cbb-bfd5-87603651f1de,2024 Spring,Computer Science,Philadelphia,Philadelphia,PA,19126,United States,Cristo Rey Boston High School,220523.0,847758
+19198,Inquiry,e95e4891-67c4-4d6f-a58c-5143f6d5226d,2026 Fall,Computer Science,Suffolk,Kings Park,NY,11754,United States,Kings Park High School,332695.0,847814
+19205,Inquiry,3d95620e-f07b-4580-b63f-fe97a106fb3a,2022 Fall,Computer Science,Philadelphia,Philadelphia,PA,19116,United States,,,847820
+19208,Inquiry,073f2f67-b31e-4ba9-95b8-7182abe213ab,2024 Fall,Computer Science,Somerset,Hillsborough,NJ,08844,United States,HILLSBOROUGH HIGH SCHOOL,310073.0,847823
+19237,Inquiry,a5f3bc1a-a699-4f07-a429-32c7d09f5710,2026 Fall,Computer Science,Lucas,Toledo,OH,43612,United States,st. Fancis de Sales High School,,847847
+19258,Inquiry,75b3c949-f947-4928-87ca-bbd66d6cbd19,2026 Fall,Computer Science,Somerset,N Plainfield,NJ,07060,United States,North Plainfield High School,311020.0,847865
+19281,Inquiry,8895d4e0-9b58-4c9f-bca9-636f6dc80759,2025 Fall,Computer Science,Morris,Chatham,NJ,07928,United States,Chatham High School,310224.0,847882
+19307,Inquiry,21fb377e-20f3-48b8-a50e-162b6e53eef6,2024 Fall,Computer Science,Middlesex,Milltown,NJ,08850,United States,Saint Joseph's High School,310790.0,847905
+19373,Inquiry,65916df3-5c47-47f6-a01c-f874f7ab3b3a,2024 Fall,Computer Science,Somerset,Bridgewater,NJ,08807,United States,BRIDGEWATER-RARITAN RGNL HS,310753.0,847955
